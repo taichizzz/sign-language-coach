@@ -1,0 +1,24 @@
+# Datasets and personal recordings (see README)
+data/
+handsign/
+my_photos/
+
+# Files the notebooks regenerate
+coach_lib/
+results/landmarks/letters_landmarks_*.csv
+results/landmarks/team_photos_landmarks.csv
+results/words/word_sequences_*.npz
+results/words/cache_*/
+results/words/word_cache.zip
+results/**/*.pkl
+
+# Demo
+demo/.venv/
+demo/mp_models/
+demo/demo_attempts/
+
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.env
+kaggle.json

@@ -1,0 +1,1537 @@
+sign,true part,change,flagged,first part named,right part,gru flags,gru still says intended
+hello,palm orientation,palm turned,False,-,False,False,False
+hello,location,moved down 0.4 shoulder widths,False,-,False,True,False
+hello,handshape,bent ring,True,handshape,True,False,False
+hello,location,moved down 0.4 shoulder widths,False,-,False,True,False
+hello,handshape,bent index,True,handshape,True,False,True
+hello,palm orientation,palm turned,False,-,False,False,True
+hello,location,moved down 0.4 shoulder widths,False,-,False,False,True
+hello,movement,movement left out,False,-,False,False,True
+hello,location,moved down 0.4 shoulder widths,False,-,False,True,False
+hello,palm orientation,palm turned,False,-,False,False,False
+hello,handshape,bent pinky,True,handshape,True,False,True
+hello,handshape,bent index,True,handshape,True,True,False
+hello,location,moved down 0.4 shoulder widths,False,-,False,False,True
+hello,movement,movement left out,False,-,False,False,True
+hello,handshape,bent pinky,True,handshape,True,True,False
+hello,handshape,bent index,True,handshape,True,True,False
+hello,location,moved up 0.4 shoulder widths,False,-,False,False,True
+hello,movement,extra shaking added,True,movement,True,False,True
+hello,movement,movement left out,False,-,False,False,True
+hello,movement,extra shaking added,False,-,False,False,True
+hello,movement,extra shaking added,False,-,False,False,True
+hello,location,moved down 0.4 shoulder widths,False,-,False,True,False
+hello,location,moved down 0.4 shoulder widths,False,-,False,True,False
+hello,handshape,bent middle,True,handshape,True,True,False
+hello,handshape,bent middle,True,handshape,True,True,False
+hello,movement,extra shaking added,True,movement,True,False,True
+hello,palm orientation,palm turned,False,-,False,False,True
+hello,movement,extra shaking added,False,-,False,False,True
+hello,movement,movement left out,False,-,False,False,True
+hello,handshape,bent middle,True,handshape,True,False,True
+hello,movement,extra shaking added,True,movement,True,False,True
+hello,movement,movement left out,False,-,False,False,True
+hello,handshape,bent ring,True,handshape,True,False,True
+hello,location,moved up 0.4 shoulder widths,True,movement,False,False,False
+hello,movement,movement left out,False,-,False,False,True
+hello,location,moved down 0.4 shoulder widths,False,-,False,False,True
+hello,handshape,bent pinky,True,handshape,True,False,True
+hello,movement,movement left out,False,-,False,False,True
+hello,handshape,bent ring,True,handshape,True,False,True
+hello,palm orientation,palm turned,False,-,False,False,True
+hello,location,moved up 0.4 shoulder widths,False,-,False,True,False
+hello,handshape,bent index,True,handshape,True,False,True
+hello,location,moved down 0.4 shoulder widths,False,-,False,True,False
+hello,handshape,bent pinky,True,handshape,True,False,True
+hello,movement,movement left out,True,handshape,False,True,False
+hello,handshape,bent pinky,True,handshape,True,False,True
+hello,location,moved down 0.4 shoulder widths,False,-,False,True,False
+hello,handshape,bent ring,True,handshape,True,False,True
+hello,palm orientation,palm turned,False,-,False,False,True
+hello,movement,movement left out,False,-,False,False,True
+hello,movement,movement left out,False,-,False,False,True
+hello,handshape,bent pinky,True,handshape,True,False,True
+hello,handshape,bent index,True,handshape,True,False,True
+hello,palm orientation,palm turned,False,-,False,False,True
+hello,location,moved down 0.4 shoulder widths,True,location,True,True,False
+hello,movement,extra shaking added,True,movement,True,False,True
+hello,location,moved down 0.4 shoulder widths,True,location,True,True,False
+hello,palm orientation,palm turned,False,-,False,False,True
+hello,handshape,bent pinky,True,handshape,True,False,True
+hello,palm orientation,palm turned,False,-,False,False,True
+hello,palm orientation,palm turned,True,location,False,False,True
+hello,location,moved up 0.4 shoulder widths,False,-,False,True,False
+hello,handshape,bent middle,True,handshape,True,False,True
+hello,location,moved down 0.4 shoulder widths,True,location,True,False,False
+hello,palm orientation,palm turned,False,-,False,False,True
+hello,location,moved up 0.4 shoulder widths,False,-,False,True,False
+hello,palm orientation,palm turned,False,-,False,False,True
+hello,palm orientation,palm turned,False,-,False,False,True
+bye,movement,extra shaking added,False,-,False,False,True
+bye,location,moved down 0.4 shoulder widths,False,-,False,False,True
+bye,movement,extra shaking added,False,-,False,False,True
+bye,palm orientation,palm turned,False,-,False,True,False
+bye,palm orientation,palm turned,False,-,False,True,False
+bye,location,moved down 0.4 shoulder widths,False,-,False,False,True
+bye,handshape,bent middle,True,handshape,True,False,False
+bye,movement,movement left out,False,-,False,False,True
+bye,location,moved up 0.4 shoulder widths,False,-,False,True,False
+bye,location,moved up 0.4 shoulder widths,True,location,True,True,False
+bye,location,moved down 0.4 shoulder widths,False,-,False,False,True
+bye,palm orientation,palm turned,False,-,False,True,False
+bye,handshape,bent pinky,False,-,False,False,True
+bye,palm orientation,palm turned,False,-,False,True,False
+bye,location,moved up 0.4 shoulder widths,True,location,True,True,False
+bye,movement,movement left out,False,-,False,False,True
+bye,handshape,bent index,True,handshape,True,False,True
+bye,movement,movement left out,False,-,False,False,True
+bye,movement,extra shaking added,False,-,False,False,True
+bye,location,moved down 0.4 shoulder widths,False,-,False,True,False
+bye,palm orientation,palm turned,False,-,False,True,False
+bye,location,moved down 0.4 shoulder widths,False,-,False,False,True
+bye,palm orientation,palm turned,False,-,False,True,False
+bye,movement,movement left out,False,-,False,False,True
+bye,palm orientation,palm turned,False,-,False,True,False
+bye,location,moved down 0.4 shoulder widths,False,-,False,False,True
+bye,handshape,bent index,True,handshape,True,False,True
+bye,handshape,bent middle,True,handshape,True,False,True
+bye,handshape,bent pinky,False,-,False,False,True
+bye,handshape,bent middle,True,handshape,True,False,True
+bye,movement,extra shaking added,False,-,False,False,True
+bye,palm orientation,palm turned,False,-,False,True,False
+bye,location,moved down 0.4 shoulder widths,False,-,False,False,True
+bye,handshape,bent pinky,False,-,False,False,True
+bye,palm orientation,palm turned,False,-,False,True,False
+bye,palm orientation,palm turned,False,-,False,True,False
+bye,location,moved up 0.4 shoulder widths,False,-,False,True,False
+bye,location,moved up 0.4 shoulder widths,False,-,False,True,False
+bye,movement,extra shaking added,False,-,False,False,True
+bye,movement,movement left out,False,-,False,False,True
+bye,movement,extra shaking added,False,-,False,False,True
+bye,location,moved down 0.4 shoulder widths,False,-,False,False,True
+bye,location,moved down 0.4 shoulder widths,False,-,False,False,False
+bye,handshape,bent pinky,True,handshape,True,False,False
+bye,movement,extra shaking added,False,-,False,False,True
+bye,handshape,bent middle,True,handshape,True,True,False
+bye,movement,movement left out,False,-,False,False,True
+bye,location,moved up 0.4 shoulder widths,False,-,False,True,False
+bye,palm orientation,palm turned,False,-,False,True,False
+bye,movement,extra shaking added,False,-,False,False,True
+bye,handshape,bent ring,True,handshape,True,False,True
+bye,handshape,bent middle,True,handshape,True,False,True
+bye,movement,movement left out,False,-,False,False,True
+bye,movement,movement left out,False,-,False,False,True
+bye,palm orientation,palm turned,False,-,False,True,False
+bye,movement,extra shaking added,False,-,False,False,True
+bye,handshape,bent middle,True,handshape,True,False,True
+bye,palm orientation,palm turned,False,-,False,True,False
+bye,movement,extra shaking added,False,-,False,True,False
+bye,handshape,bent middle,True,handshape,True,False,True
+bye,handshape,bent ring,True,handshape,True,False,True
+bye,location,moved down 0.4 shoulder widths,False,-,False,False,True
+bye,movement,movement left out,True,handshape,False,False,True
+bye,location,moved down 0.4 shoulder widths,False,-,False,False,True
+bye,location,moved down 0.4 shoulder widths,False,-,False,False,True
+bye,handshape,bent middle,True,handshape,True,True,False
+bye,palm orientation,palm turned,False,-,False,True,False
+bye,handshape,bent ring,True,handshape,True,False,True
+bye,location,moved down 0.4 shoulder widths,False,-,False,False,True
+bye,location,moved up 0.4 shoulder widths,False,-,False,True,False
+bye,palm orientation,palm turned,False,-,False,True,False
+bye,handshape,bent middle,True,handshape,True,False,True
+thankyou,location,moved up 0.4 shoulder widths,True,location,True,True,False
+thankyou,handshape,bent index,True,handshape,True,False,True
+thankyou,palm orientation,palm turned,False,-,False,True,False
+thankyou,movement,extra shaking added,False,-,False,False,True
+thankyou,palm orientation,palm turned,False,-,False,True,False
+thankyou,movement,extra shaking added,False,-,False,True,False
+thankyou,palm orientation,palm turned,False,-,False,True,False
+thankyou,movement,movement left out,False,-,False,True,False
+thankyou,location,moved down 0.4 shoulder widths,False,-,False,False,True
+thankyou,location,moved down 0.4 shoulder widths,False,-,False,False,True
+thankyou,palm orientation,palm turned,False,-,False,True,False
+thankyou,palm orientation,palm turned,False,-,False,True,False
+thankyou,palm orientation,palm turned,False,-,False,True,False
+thankyou,handshape,bent pinky,True,handshape,True,False,True
+thankyou,palm orientation,palm turned,False,-,False,True,False
+thankyou,movement,extra shaking added,False,-,False,False,True
+thankyou,movement,movement left out,False,-,False,False,True
+thankyou,movement,movement left out,False,-,False,False,True
+thankyou,palm orientation,palm turned,False,-,False,True,False
+thankyou,movement,extra shaking added,False,-,False,False,True
+thankyou,palm orientation,palm turned,False,-,False,True,False
+thankyou,location,moved up 0.4 shoulder widths,False,-,False,False,True
+thankyou,handshape,bent middle,True,handshape,True,False,True
+thankyou,palm orientation,palm turned,False,-,False,True,False
+thankyou,location,moved down 0.4 shoulder widths,False,-,False,True,False
+thankyou,palm orientation,palm turned,False,-,False,True,False
+thankyou,movement,movement left out,False,-,False,False,True
+thankyou,location,moved up 0.4 shoulder widths,True,handshape,False,False,True
+thankyou,movement,movement left out,False,-,False,False,True
+thankyou,location,moved down 0.4 shoulder widths,False,-,False,True,False
+thankyou,handshape,bent ring,True,handshape,True,False,True
+thankyou,movement,movement left out,False,-,False,False,True
+thankyou,handshape,bent index,True,handshape,True,False,True
+thankyou,movement,extra shaking added,False,-,False,False,True
+thankyou,handshape,bent index,True,handshape,True,False,True
+thankyou,movement,movement left out,False,-,False,False,True
+thankyou,movement,movement left out,False,-,False,False,True
+thankyou,palm orientation,palm turned,False,-,False,True,False
+thankyou,movement,movement left out,False,-,False,False,True
+thankyou,palm orientation,palm turned,False,-,False,True,False
+thankyou,location,moved up 0.4 shoulder widths,True,location,True,False,True
+thankyou,palm orientation,palm turned,False,-,False,True,False
+thankyou,palm orientation,palm turned,False,-,False,False,False
+thankyou,handshape,bent middle,True,handshape,True,False,True
+thankyou,location,moved down 0.4 shoulder widths,False,-,False,False,True
+thankyou,movement,movement left out,False,-,False,False,True
+thankyou,palm orientation,palm turned,False,-,False,True,False
+thankyou,palm orientation,palm turned,False,-,False,True,False
+thankyou,palm orientation,palm turned,False,-,False,True,False
+thankyou,handshape,bent pinky,True,handshape,True,False,True
+thankyou,palm orientation,palm turned,False,-,False,True,False
+thankyou,location,moved down 0.4 shoulder widths,False,-,False,False,True
+thankyou,movement,movement left out,False,-,False,False,True
+thankyou,handshape,bent pinky,True,handshape,True,False,True
+thankyou,movement,movement left out,False,-,False,False,True
+please,palm orientation,palm turned,True,palm orientation,True,True,False
+please,palm orientation,palm turned,True,palm orientation,True,False,True
+please,location,moved up 0.4 shoulder widths,True,location,True,True,False
+please,location,moved down 0.4 shoulder widths,True,location,True,False,True
+please,location,moved up 0.4 shoulder widths,True,location,True,True,False
+please,location,moved down 0.4 shoulder widths,True,location,True,False,True
+please,location,moved down 0.4 shoulder widths,True,location,True,False,True
+please,palm orientation,palm turned,True,palm orientation,True,False,True
+please,movement,extra shaking added,False,-,False,False,True
+please,movement,extra shaking added,False,-,False,False,True
+please,palm orientation,palm turned,True,palm orientation,True,True,False
+please,handshape,bent index,True,handshape,True,False,True
+please,palm orientation,palm turned,False,-,False,False,False
+please,movement,movement left out,False,-,False,False,True
+please,handshape,bent pinky,True,handshape,True,False,False
+please,handshape,bent index,True,handshape,True,False,True
+please,movement,movement left out,False,-,False,False,True
+please,handshape,bent middle,True,handshape,True,False,True
+please,location,moved down 0.4 shoulder widths,True,location,True,False,True
+please,palm orientation,palm turned,True,palm orientation,True,False,True
+please,handshape,bent index,True,handshape,True,False,True
+please,handshape,bent ring,True,handshape,True,False,True
+please,location,moved down 0.4 shoulder widths,True,location,True,False,True
+please,handshape,bent pinky,True,handshape,True,False,False
+please,movement,extra shaking added,False,-,False,False,True
+please,palm orientation,palm turned,True,palm orientation,True,False,True
+please,movement,movement left out,False,-,False,False,True
+please,palm orientation,palm turned,False,-,False,False,False
+please,handshape,bent index,True,handshape,True,False,True
+please,handshape,bent ring,True,handshape,True,False,True
+please,handshape,bent middle,True,handshape,True,False,True
+please,handshape,bent middle,True,handshape,True,False,True
+please,location,moved down 0.4 shoulder widths,True,location,True,False,True
+please,handshape,bent pinky,True,handshape,True,False,True
+please,movement,movement left out,False,-,False,False,True
+please,location,moved down 0.4 shoulder widths,False,-,False,False,True
+please,movement,movement left out,False,-,False,False,True
+please,movement,movement left out,False,-,False,False,True
+please,movement,movement left out,False,-,False,False,True
+please,location,moved up 0.4 shoulder widths,True,location,True,True,False
+please,movement,extra shaking added,False,-,False,False,True
+please,movement,extra shaking added,True,movement,True,False,True
+please,movement,movement left out,False,-,False,False,True
+please,palm orientation,palm turned,True,palm orientation,True,True,False
+please,movement,movement left out,False,-,False,False,True
+please,handshape,bent middle,True,handshape,True,False,True
+please,palm orientation,palm turned,False,-,False,False,True
+please,palm orientation,palm turned,False,-,False,False,True
+please,movement,extra shaking added,False,-,False,False,True
+please,palm orientation,palm turned,False,-,False,False,True
+please,movement,extra shaking added,False,-,False,False,True
+please,handshape,bent middle,True,handshape,True,False,True
+please,palm orientation,palm turned,True,palm orientation,True,False,False
+please,palm orientation,palm turned,True,palm orientation,True,False,True
+please,location,moved down 0.4 shoulder widths,True,location,True,False,True
+please,location,moved down 0.4 shoulder widths,True,location,True,False,True
+please,location,moved down 0.4 shoulder widths,True,location,True,False,True
+please,location,moved down 0.4 shoulder widths,True,location,True,False,True
+please,movement,extra shaking added,False,-,False,False,True
+please,location,moved down 0.4 shoulder widths,True,location,True,False,True
+please,palm orientation,palm turned,True,palm orientation,True,False,True
+please,handshape,bent middle,True,handshape,True,False,True
+please,location,moved down 0.4 shoulder widths,True,location,True,False,True
+please,location,moved down 0.4 shoulder widths,True,location,True,False,True
+please,movement,movement left out,False,-,False,False,True
+yes,handshape,straightened ring,True,handshape,True,False,False
+yes,location,moved down 0.4 shoulder widths,False,-,False,False,True
+yes,location,moved up 0.4 shoulder widths,True,location,True,True,False
+yes,handshape,straightened middle,True,handshape,True,False,True
+yes,handshape,straightened index,True,handshape,True,False,True
+yes,handshape,straightened ring,True,handshape,True,False,True
+yes,palm orientation,palm turned,False,-,False,False,False
+yes,handshape,straightened ring,True,handshape,True,False,True
+yes,handshape,straightened pinky,True,handshape,True,False,True
+yes,palm orientation,palm turned,False,-,False,True,False
+yes,movement,movement left out,False,-,False,False,False
+yes,movement,extra shaking added,False,-,False,False,True
+yes,movement,extra shaking added,False,-,False,False,True
+yes,location,moved up 0.4 shoulder widths,False,-,False,True,False
+yes,location,moved down 0.4 shoulder widths,False,-,False,False,True
+yes,movement,extra shaking added,False,-,False,False,False
+yes,location,moved down 0.4 shoulder widths,False,-,False,True,False
+yes,palm orientation,palm turned,False,-,False,False,True
+yes,movement,extra shaking added,True,movement,True,True,False
+yes,movement,movement left out,False,-,False,True,False
+yes,location,moved down 0.4 shoulder widths,False,-,False,True,False
+yes,location,moved down 0.4 shoulder widths,False,-,False,False,True
+yes,movement,extra shaking added,False,-,False,False,True
+yes,palm orientation,palm turned,False,-,False,True,False
+yes,movement,extra shaking added,False,-,False,False,True
+yes,location,moved up 0.4 shoulder widths,True,location,True,True,False
+yes,location,moved up 0.4 shoulder widths,True,location,True,True,False
+yes,location,moved down 0.4 shoulder widths,False,-,False,False,True
+yes,handshape,straightened middle,True,handshape,True,False,True
+yes,handshape,straightened pinky,False,-,False,False,True
+yes,handshape,straightened ring,True,handshape,True,False,True
+yes,palm orientation,palm turned,True,palm orientation,True,True,False
+yes,location,moved up 0.4 shoulder widths,False,-,False,False,True
+yes,palm orientation,palm turned,True,palm orientation,True,True,False
+yes,palm orientation,palm turned,True,palm orientation,True,True,False
+yes,movement,extra shaking added,False,-,False,True,False
+yes,location,moved down 0.4 shoulder widths,False,-,False,True,False
+yes,location,moved down 0.4 shoulder widths,False,-,False,False,False
+yes,movement,movement left out,False,-,False,False,True
+yes,palm orientation,palm turned,True,movement,False,True,False
+yes,palm orientation,palm turned,True,movement,False,True,False
+yes,movement,movement left out,False,-,False,False,False
+yes,palm orientation,palm turned,True,palm orientation,True,True,False
+yes,location,moved down 0.4 shoulder widths,True,location,True,True,False
+yes,handshape,straightened pinky,True,handshape,True,False,True
+yes,palm orientation,palm turned,True,palm orientation,True,False,True
+yes,movement,extra shaking added,True,movement,True,False,True
+yes,palm orientation,palm turned,False,-,False,True,False
+yes,palm orientation,palm turned,False,-,False,True,False
+yes,handshape,straightened middle,True,handshape,True,False,True
+yes,location,moved down 0.4 shoulder widths,False,-,False,False,True
+yes,palm orientation,palm turned,False,-,False,True,False
+yes,handshape,straightened pinky,True,handshape,True,False,True
+yes,movement,movement left out,False,-,False,False,True
+yes,movement,movement left out,False,-,False,False,True
+yes,location,moved down 0.4 shoulder widths,False,-,False,False,True
+yes,handshape,straightened ring,True,handshape,True,False,True
+yes,movement,movement left out,False,-,False,False,True
+yes,handshape,straightened index,True,handshape,True,False,True
+yes,handshape,straightened ring,True,handshape,True,False,True
+yes,movement,extra shaking added,False,-,False,False,True
+yes,palm orientation,palm turned,False,-,False,True,False
+yes,palm orientation,palm turned,False,-,False,True,False
+no,handshape,bent index,True,handshape,True,True,False
+no,movement,extra shaking added,True,movement,True,False,True
+no,handshape,straightened pinky,False,-,False,False,True
+no,palm orientation,palm turned,False,-,False,True,False
+no,movement,movement left out,False,-,False,False,True
+no,handshape,straightened pinky,True,handshape,True,False,True
+no,location,moved down 0.4 shoulder widths,True,location,True,True,False
+no,handshape,straightened ring,False,-,False,False,True
+no,palm orientation,palm turned,False,-,False,True,False
+no,handshape,straightened ring,False,-,False,True,False
+no,palm orientation,palm turned,True,palm orientation,True,True,False
+no,handshape,bent middle,True,handshape,True,False,True
+no,location,moved up 0.4 shoulder widths,True,location,True,True,False
+no,movement,extra shaking added,True,movement,True,False,True
+no,handshape,straightened ring,False,-,False,False,True
+no,movement,extra shaking added,True,movement,True,False,True
+no,handshape,bent middle,True,handshape,True,False,True
+no,movement,extra shaking added,True,movement,True,False,True
+no,palm orientation,palm turned,False,-,False,True,False
+no,movement,extra shaking added,True,movement,True,False,True
+no,location,moved down 0.4 shoulder widths,True,location,True,True,False
+no,movement,movement left out,False,-,False,False,True
+no,location,moved down 0.4 shoulder widths,True,location,True,False,True
+no,movement,movement left out,False,-,False,False,True
+no,movement,extra shaking added,True,movement,True,False,True
+no,movement,extra shaking added,False,-,False,False,True
+no,movement,movement left out,False,-,False,False,True
+no,movement,movement left out,False,-,False,False,True
+no,palm orientation,palm turned,False,-,False,True,False
+no,movement,extra shaking added,False,-,False,False,True
+no,handshape,bent index,True,handshape,True,False,True
+no,movement,extra shaking added,True,movement,True,False,True
+no,palm orientation,palm turned,False,-,False,True,False
+no,palm orientation,palm turned,False,-,False,True,False
+no,palm orientation,palm turned,False,-,False,True,False
+no,handshape,bent index,True,handshape,True,False,False
+no,handshape,straightened ring,False,-,False,False,True
+no,palm orientation,palm turned,False,-,False,True,False
+no,location,moved down 0.4 shoulder widths,False,-,False,False,True
+no,movement,movement left out,False,-,False,False,True
+no,palm orientation,palm turned,False,-,False,True,False
+no,handshape,bent middle,True,handshape,True,False,True
+no,palm orientation,palm turned,False,-,False,True,False
+no,palm orientation,palm turned,False,-,False,True,False
+no,palm orientation,palm turned,False,-,False,True,False
+no,movement,extra shaking added,True,movement,True,False,True
+no,location,moved down 0.4 shoulder widths,False,-,False,False,True
+no,location,moved down 0.4 shoulder widths,False,-,False,False,True
+no,location,moved up 0.4 shoulder widths,True,location,True,True,False
+mom,handshape,bent ring,True,handshape,True,False,True
+mom,location,moved down 0.4 shoulder widths,False,-,False,False,False
+mom,palm orientation,palm turned,False,-,False,True,False
+mom,handshape,bent middle,True,handshape,True,True,False
+mom,palm orientation,palm turned,False,-,False,False,False
+mom,location,moved up 0.4 shoulder widths,True,location,True,True,False
+mom,handshape,bent middle,True,handshape,True,True,False
+mom,handshape,bent index,True,handshape,True,False,True
+mom,palm orientation,palm turned,False,-,False,False,False
+mom,palm orientation,palm turned,False,-,False,True,False
+mom,palm orientation,palm turned,False,-,False,True,False
+mom,handshape,bent ring,True,handshape,True,True,False
+mom,handshape,bent index,True,handshape,True,False,True
+mom,palm orientation,palm turned,True,palm orientation,True,False,False
+mom,location,moved down 0.4 shoulder widths,True,location,True,True,False
+mom,palm orientation,palm turned,False,-,False,False,True
+mom,location,moved up 0.4 shoulder widths,False,-,False,True,False
+mom,location,moved down 0.4 shoulder widths,True,location,True,False,True
+mom,palm orientation,palm turned,False,-,False,False,False
+mom,location,moved down 0.4 shoulder widths,False,-,False,True,False
+mom,location,moved down 0.4 shoulder widths,True,location,True,False,False
+mom,palm orientation,palm turned,False,-,False,True,False
+mom,palm orientation,palm turned,False,-,False,True,False
+mom,location,moved down 0.4 shoulder widths,True,location,True,False,True
+mom,location,moved up 0.4 shoulder widths,False,-,False,True,False
+mom,handshape,bent ring,True,handshape,True,False,True
+mom,handshape,bent ring,True,handshape,True,False,True
+mom,handshape,bent pinky,True,handshape,True,False,True
+mom,movement,extra shaking added,False,-,False,False,True
+mom,location,moved down 0.4 shoulder widths,True,location,True,False,True
+mom,movement,movement left out,False,-,False,False,True
+mom,movement,movement left out,False,-,False,False,True
+mom,handshape,bent pinky,True,handshape,True,False,False
+mom,palm orientation,palm turned,False,-,False,True,False
+mom,movement,extra shaking added,False,-,False,False,True
+mom,handshape,bent middle,True,handshape,True,False,True
+mom,location,moved down 0.4 shoulder widths,False,-,False,True,False
+mom,location,moved up 0.4 shoulder widths,True,location,True,True,False
+mom,handshape,bent pinky,True,handshape,True,True,False
+mom,handshape,bent index,True,handshape,True,False,True
+mom,handshape,bent ring,True,handshape,True,True,False
+mom,handshape,bent ring,True,handshape,True,False,True
+mom,location,moved down 0.4 shoulder widths,False,-,False,False,False
+mom,palm orientation,palm turned,False,-,False,True,False
+mom,handshape,bent middle,True,handshape,True,True,False
+mom,handshape,bent middle,True,handshape,True,True,False
+mom,location,moved down 0.4 shoulder widths,True,location,True,True,False
+mom,movement,extra shaking added,False,-,False,False,True
+mom,handshape,bent index,True,handshape,True,False,False
+mom,movement,movement left out,False,-,False,False,True
+mom,palm orientation,palm turned,False,-,False,False,True
+mom,movement,movement left out,False,-,False,False,True
+mom,palm orientation,palm turned,True,movement,False,False,True
+mom,palm orientation,palm turned,False,-,False,False,True
+mom,movement,extra shaking added,False,-,False,False,True
+mom,palm orientation,palm turned,False,-,False,False,True
+mom,location,moved up 0.4 shoulder widths,True,location,True,True,False
+mom,location,moved down 0.4 shoulder widths,True,location,True,True,False
+mom,palm orientation,palm turned,False,-,False,False,True
+mom,handshape,bent index,True,handshape,True,False,False
+mom,movement,extra shaking added,False,-,False,False,True
+mom,location,moved down 0.4 shoulder widths,False,-,False,True,False
+mom,location,moved down 0.4 shoulder widths,True,location,True,True,False
+mom,handshape,bent pinky,True,handshape,True,False,True
+mom,palm orientation,palm turned,False,-,False,False,True
+mom,handshape,bent pinky,True,handshape,True,False,True
+dad,handshape,bent index,True,handshape,True,False,True
+dad,movement,extra shaking added,True,movement,True,False,True
+dad,movement,movement left out,False,-,False,False,True
+dad,handshape,bent pinky,True,handshape,True,False,True
+dad,palm orientation,palm turned,False,-,False,True,False
+dad,movement,movement left out,False,-,False,False,True
+dad,movement,extra shaking added,True,movement,True,False,True
+dad,movement,movement left out,False,-,False,False,True
+dad,movement,extra shaking added,True,movement,True,False,True
+dad,movement,extra shaking added,True,movement,True,False,True
+dad,movement,extra shaking added,True,movement,True,False,True
+dad,location,moved down 0.4 shoulder widths,False,-,False,False,False
+dad,movement,extra shaking added,False,-,False,False,True
+dad,palm orientation,palm turned,False,-,False,False,True
+dad,movement,extra shaking added,True,movement,True,False,True
+dad,movement,movement left out,False,-,False,True,False
+dad,location,moved down 0.4 shoulder widths,False,-,False,True,False
+dad,handshape,bent index,True,handshape,True,True,False
+dad,movement,extra shaking added,True,movement,True,False,True
+dad,location,moved down 0.4 shoulder widths,False,-,False,True,False
+dad,movement,extra shaking added,True,movement,True,False,True
+dad,handshape,bent index,True,handshape,True,False,True
+dad,handshape,bent pinky,True,handshape,True,False,True
+dad,palm orientation,palm turned,False,-,False,False,True
+dad,palm orientation,palm turned,False,-,False,False,True
+dad,movement,extra shaking added,False,-,False,False,True
+dad,handshape,bent pinky,True,handshape,True,False,True
+dad,handshape,bent middle,True,handshape,True,False,True
+dad,handshape,bent middle,True,handshape,True,False,True
+dad,handshape,bent middle,True,handshape,True,False,True
+dad,location,moved down 0.4 shoulder widths,True,location,True,True,False
+dad,location,moved down 0.4 shoulder widths,True,location,True,True,False
+dad,movement,movement left out,False,-,False,False,True
+dad,palm orientation,palm turned,False,-,False,False,True
+dad,palm orientation,palm turned,False,-,False,False,False
+dad,palm orientation,palm turned,False,-,False,False,True
+dad,location,moved up 0.4 shoulder widths,True,handshape,False,False,False
+dad,palm orientation,palm turned,False,-,False,False,True
+dad,palm orientation,palm turned,False,-,False,False,True
+dad,movement,movement left out,False,-,False,False,True
+dad,location,moved down 0.4 shoulder widths,False,-,False,True,False
+dad,handshape,bent ring,True,handshape,True,False,True
+dad,movement,extra shaking added,False,-,False,False,True
+dad,handshape,bent middle,True,handshape,True,False,True
+dad,handshape,bent pinky,True,handshape,True,False,True
+dad,location,moved up 0.4 shoulder widths,True,location,True,False,True
+dad,handshape,bent ring,True,handshape,True,False,True
+dad,palm orientation,palm turned,False,-,False,False,True
+dad,location,moved up 0.4 shoulder widths,True,location,True,False,True
+dad,handshape,bent pinky,True,handshape,True,False,False
+dad,movement,extra shaking added,True,movement,True,False,True
+dad,handshape,bent index,True,handshape,True,True,False
+dad,movement,movement left out,False,-,False,False,True
+dad,palm orientation,palm turned,False,-,False,False,True
+dad,palm orientation,palm turned,False,-,False,False,True
+dad,handshape,bent middle,True,handshape,True,False,True
+dad,handshape,bent ring,True,handshape,True,False,True
+dad,movement,extra shaking added,True,movement,True,False,True
+dad,palm orientation,palm turned,False,-,False,False,True
+dad,movement,extra shaking added,True,movement,True,False,True
+dad,palm orientation,palm turned,False,-,False,False,False
+dad,movement,movement left out,False,-,False,False,True
+dad,palm orientation,palm turned,False,-,False,False,True
+dad,palm orientation,palm turned,False,-,False,False,True
+dad,movement,movement left out,False,-,False,False,True
+dad,movement,movement left out,False,-,False,False,True
+dad,handshape,bent pinky,True,handshape,True,False,True
+dad,location,moved up 0.4 shoulder widths,True,location,True,False,True
+dad,location,moved down 0.4 shoulder widths,False,-,False,False,True
+grandma,location,moved down 0.4 shoulder widths,True,handshape,False,True,False
+grandma,palm orientation,palm turned,False,-,False,False,True
+grandma,handshape,bent index,True,handshape,True,True,False
+grandma,handshape,bent middle,True,handshape,True,True,False
+grandma,handshape,bent ring,True,handshape,True,False,True
+grandma,handshape,bent ring,True,handshape,True,True,False
+grandma,palm orientation,palm turned,False,-,False,True,False
+grandma,palm orientation,palm turned,False,-,False,True,False
+grandma,movement,movement left out,False,-,False,False,False
+grandma,palm orientation,palm turned,False,-,False,True,False
+grandma,handshape,bent ring,True,handshape,True,False,True
+grandma,handshape,bent ring,True,handshape,True,False,True
+grandma,palm orientation,palm turned,False,-,False,True,False
+grandma,handshape,bent pinky,True,handshape,True,False,True
+grandma,location,moved down 0.4 shoulder widths,True,location,True,False,False
+grandma,handshape,bent ring,True,handshape,True,False,True
+grandma,location,moved down 0.4 shoulder widths,False,-,False,True,False
+grandma,handshape,bent pinky,True,handshape,True,False,True
+grandma,palm orientation,palm turned,False,-,False,True,False
+grandma,handshape,bent index,True,handshape,True,True,False
+grandma,handshape,bent middle,True,handshape,True,False,True
+grandma,handshape,bent index,True,handshape,True,True,False
+grandma,palm orientation,palm turned,False,-,False,True,False
+grandma,movement,movement left out,False,-,False,False,True
+grandma,palm orientation,palm turned,True,palm orientation,True,True,False
+grandma,handshape,bent index,True,handshape,True,False,True
+grandma,location,moved down 0.4 shoulder widths,False,-,False,False,False
+grandma,movement,extra shaking added,True,movement,True,True,False
+grandma,palm orientation,palm turned,True,palm orientation,True,False,False
+grandma,handshape,bent pinky,True,handshape,True,False,False
+grandma,handshape,bent middle,True,handshape,True,False,True
+grandma,handshape,bent middle,True,handshape,True,True,False
+grandma,palm orientation,palm turned,False,-,False,True,False
+grandma,palm orientation,palm turned,False,-,False,True,False
+grandma,palm orientation,palm turned,True,palm orientation,True,False,True
+grandma,handshape,bent pinky,True,handshape,True,False,False
+grandma,movement,extra shaking added,True,handshape,False,False,True
+grandma,palm orientation,palm turned,True,palm orientation,True,False,True
+grandma,palm orientation,palm turned,False,-,False,True,False
+grandma,handshape,bent middle,True,handshape,True,False,True
+grandma,palm orientation,palm turned,False,-,False,False,True
+grandma,movement,movement left out,True,handshape,False,False,True
+grandma,movement,extra shaking added,True,movement,True,False,True
+grandma,handshape,bent index,True,handshape,True,False,True
+grandma,movement,extra shaking added,False,-,False,False,True
+grandma,palm orientation,palm turned,True,handshape,False,False,False
+grandma,movement,movement left out,False,-,False,False,True
+grandma,palm orientation,palm turned,False,-,False,True,False
+grandma,handshape,bent pinky,True,handshape,True,False,True
+grandma,palm orientation,palm turned,False,-,False,True,False
+grandma,handshape,bent index,True,handshape,True,False,True
+grandma,handshape,bent pinky,True,handshape,True,False,True
+grandma,handshape,bent ring,True,handshape,True,False,True
+grandma,handshape,bent pinky,True,handshape,True,False,True
+grandma,movement,extra shaking added,False,-,False,False,True
+grandpa,palm orientation,palm turned,False,-,False,True,False
+grandpa,location,moved up 0.4 shoulder widths,False,-,False,False,True
+grandpa,movement,movement left out,False,-,False,False,True
+grandpa,handshape,bent index,True,handshape,True,False,True
+grandpa,handshape,bent ring,True,handshape,True,False,True
+grandpa,movement,extra shaking added,False,-,False,False,True
+grandpa,palm orientation,palm turned,False,-,False,False,True
+grandpa,location,moved down 0.4 shoulder widths,False,-,False,True,False
+grandpa,movement,movement left out,False,-,False,False,False
+grandpa,movement,extra shaking added,True,movement,True,False,True
+grandpa,location,moved down 0.4 shoulder widths,False,-,False,True,False
+grandpa,location,moved down 0.4 shoulder widths,False,-,False,True,False
+grandpa,palm orientation,palm turned,False,-,False,False,True
+grandpa,location,moved down 0.4 shoulder widths,False,-,False,True,False
+grandpa,palm orientation,palm turned,False,-,False,False,True
+grandpa,handshape,bent middle,True,handshape,True,False,True
+grandpa,handshape,bent pinky,True,handshape,True,False,True
+grandpa,location,moved down 0.4 shoulder widths,False,-,False,True,False
+grandpa,movement,movement left out,False,-,False,False,True
+grandpa,movement,extra shaking added,True,movement,True,False,True
+grandpa,palm orientation,palm turned,False,-,False,False,True
+grandpa,location,moved up 0.4 shoulder widths,False,-,False,False,True
+grandpa,movement,extra shaking added,True,movement,True,False,True
+grandpa,palm orientation,palm turned,False,-,False,False,True
+grandpa,location,moved down 0.4 shoulder widths,False,-,False,True,False
+grandpa,handshape,bent index,True,handshape,True,False,True
+grandpa,palm orientation,palm turned,False,-,False,False,True
+grandpa,palm orientation,palm turned,False,-,False,False,True
+grandpa,movement,extra shaking added,True,movement,True,False,True
+grandpa,palm orientation,palm turned,False,-,False,False,True
+grandpa,location,moved down 0.4 shoulder widths,False,-,False,False,True
+grandpa,location,moved up 0.4 shoulder widths,False,-,False,False,True
+grandpa,location,moved down 0.4 shoulder widths,False,-,False,False,False
+grandpa,movement,extra shaking added,True,movement,True,False,True
+grandpa,handshape,bent ring,True,handshape,True,False,True
+grandpa,movement,movement left out,False,-,False,True,False
+grandpa,palm orientation,palm turned,False,-,False,False,True
+grandpa,location,moved down 0.4 shoulder widths,False,-,False,True,False
+grandpa,palm orientation,palm turned,True,movement,False,False,True
+grandpa,movement,extra shaking added,True,movement,True,True,False
+grandpa,movement,extra shaking added,True,movement,True,False,True
+grandpa,movement,movement left out,False,-,False,False,True
+grandpa,palm orientation,palm turned,False,-,False,False,False
+grandpa,handshape,bent pinky,True,handshape,True,False,True
+grandpa,location,moved down 0.4 shoulder widths,False,-,False,False,False
+grandpa,movement,extra shaking added,False,-,False,False,True
+grandpa,handshape,bent pinky,True,handshape,True,False,True
+grandpa,movement,movement left out,False,-,False,False,True
+grandpa,handshape,bent pinky,True,handshape,True,False,True
+grandpa,handshape,bent ring,True,handshape,True,False,True
+grandpa,location,moved down 0.4 shoulder widths,True,location,True,False,True
+grandpa,handshape,bent middle,True,handshape,True,False,True
+grandpa,palm orientation,palm turned,False,-,False,False,True
+grandpa,movement,extra shaking added,False,-,False,False,True
+grandpa,palm orientation,palm turned,False,-,False,False,True
+grandpa,movement,extra shaking added,True,movement,True,False,True
+grandpa,handshape,bent middle,True,handshape,True,False,True
+grandpa,movement,movement left out,False,-,False,False,True
+girl,handshape,straightened middle,True,handshape,True,False,True
+girl,palm orientation,palm turned,True,location,False,True,False
+girl,handshape,straightened ring,True,handshape,True,False,True
+girl,movement,movement left out,False,-,False,False,True
+girl,location,moved up 0.4 shoulder widths,True,location,True,False,True
+girl,movement,extra shaking added,True,location,False,False,True
+girl,movement,extra shaking added,True,location,False,False,True
+girl,handshape,straightened ring,True,handshape,True,False,True
+girl,location,moved down 0.4 shoulder widths,True,location,True,True,False
+girl,palm orientation,palm turned,True,location,False,True,False
+girl,movement,movement left out,True,location,False,False,True
+girl,handshape,straightened ring,True,handshape,True,False,False
+girl,handshape,straightened index,True,handshape,True,True,False
+girl,location,moved down 0.4 shoulder widths,True,location,True,True,False
+girl,location,moved up 0.4 shoulder widths,True,location,True,True,False
+girl,location,moved up 0.4 shoulder widths,True,location,True,False,True
+girl,palm orientation,palm turned,True,handshape,False,True,False
+girl,location,moved up 0.4 shoulder widths,True,location,True,True,False
+girl,movement,extra shaking added,True,handshape,False,True,False
+girl,location,moved down 0.4 shoulder widths,True,location,True,True,False
+girl,palm orientation,palm turned,True,handshape,False,True,False
+girl,location,moved down 0.4 shoulder widths,True,location,True,True,False
+girl,movement,extra shaking added,True,location,False,False,True
+girl,handshape,straightened pinky,True,location,False,True,False
+girl,handshape,straightened index,True,handshape,True,True,False
+girl,palm orientation,palm turned,True,handshape,False,True,False
+girl,location,moved down 0.4 shoulder widths,True,location,True,True,False
+girl,location,moved down 0.4 shoulder widths,True,location,True,True,False
+girl,handshape,straightened pinky,True,location,False,False,True
+girl,palm orientation,palm turned,True,palm orientation,True,True,False
+girl,location,moved up 0.4 shoulder widths,True,location,True,True,False
+girl,location,moved down 0.4 shoulder widths,True,location,True,True,False
+girl,palm orientation,palm turned,False,-,False,True,False
+girl,movement,movement left out,False,-,False,False,True
+girl,location,moved down 0.4 shoulder widths,False,-,False,True,False
+girl,location,moved down 0.4 shoulder widths,True,location,True,True,False
+girl,handshape,straightened index,True,handshape,True,False,True
+girl,handshape,straightened index,True,handshape,True,False,False
+girl,movement,movement left out,False,-,False,False,True
+girl,location,moved down 0.4 shoulder widths,True,location,True,False,False
+girl,handshape,straightened index,True,handshape,True,False,True
+girl,location,moved down 0.4 shoulder widths,True,location,True,True,False
+girl,movement,extra shaking added,False,-,False,False,True
+girl,palm orientation,palm turned,False,-,False,True,False
+girl,handshape,straightened index,True,handshape,True,False,False
+girl,handshape,straightened middle,True,handshape,True,False,True
+girl,handshape,straightened middle,True,handshape,True,False,False
+girl,movement,movement left out,True,location,False,False,True
+girl,handshape,straightened pinky,True,handshape,True,False,True
+girl,handshape,straightened middle,True,handshape,True,True,False
+girl,movement,movement left out,False,-,False,False,True
+girl,handshape,straightened middle,True,handshape,True,False,True
+girl,movement,movement left out,True,location,False,False,True
+girl,location,moved down 0.4 shoulder widths,True,location,True,False,False
+girl,handshape,straightened ring,True,handshape,True,True,False
+girl,movement,extra shaking added,True,location,False,False,True
+boy,handshape,bent index,True,handshape,True,False,True
+boy,location,moved down 0.4 shoulder widths,False,-,False,False,True
+boy,handshape,bent index,True,handshape,True,False,True
+boy,location,moved up 0.4 shoulder widths,False,-,False,False,True
+boy,movement,movement left out,False,-,False,False,True
+boy,handshape,bent middle,True,handshape,True,False,True
+boy,movement,movement left out,False,-,False,False,True
+boy,palm orientation,palm turned,False,-,False,True,False
+boy,movement,movement left out,False,-,False,False,True
+boy,handshape,bent pinky,True,handshape,True,False,True
+boy,movement,extra shaking added,True,movement,True,False,True
+boy,palm orientation,palm turned,False,-,False,True,False
+boy,handshape,bent index,True,handshape,True,False,True
+boy,movement,extra shaking added,True,movement,True,False,True
+boy,movement,movement left out,False,-,False,False,True
+boy,palm orientation,palm turned,False,-,False,True,False
+boy,location,moved down 0.4 shoulder widths,False,-,False,False,False
+boy,palm orientation,palm turned,False,-,False,True,False
+boy,palm orientation,palm turned,True,palm orientation,True,True,False
+boy,palm orientation,palm turned,False,-,False,True,False
+boy,location,moved down 0.4 shoulder widths,False,-,False,False,True
+boy,handshape,bent ring,True,handshape,True,False,True
+boy,location,moved down 0.4 shoulder widths,False,-,False,True,False
+boy,location,moved down 0.4 shoulder widths,False,-,False,False,True
+boy,location,moved down 0.4 shoulder widths,False,-,False,False,False
+boy,location,moved down 0.4 shoulder widths,False,-,False,True,False
+boy,palm orientation,palm turned,False,-,False,True,False
+boy,movement,movement left out,False,-,False,False,True
+boy,handshape,bent pinky,True,handshape,True,False,True
+boy,handshape,bent pinky,True,handshape,True,False,True
+boy,handshape,bent index,True,handshape,True,False,True
+boy,handshape,bent ring,True,handshape,True,False,True
+boy,location,moved down 0.4 shoulder widths,True,location,True,True,False
+boy,movement,movement left out,False,-,False,False,True
+boy,location,moved down 0.4 shoulder widths,True,location,True,True,False
+boy,movement,extra shaking added,True,movement,True,False,True
+boy,handshape,bent index,True,handshape,True,False,True
+boy,movement,extra shaking added,True,movement,True,False,True
+boy,movement,extra shaking added,True,movement,True,False,True
+boy,movement,movement left out,False,-,False,False,True
+boy,location,moved up 0.4 shoulder widths,False,-,False,False,True
+boy,palm orientation,palm turned,False,-,False,True,False
+boy,palm orientation,palm turned,False,-,False,True,False
+boy,location,moved down 0.4 shoulder widths,False,-,False,True,False
+boy,location,moved down 0.4 shoulder widths,True,movement,False,False,True
+boy,palm orientation,palm turned,False,-,False,True,False
+boy,movement,extra shaking added,True,movement,True,False,True
+boy,palm orientation,palm turned,False,-,False,True,False
+boy,movement,extra shaking added,True,movement,True,False,True
+boy,palm orientation,palm turned,False,-,False,True,False
+boy,location,moved down 0.4 shoulder widths,False,-,False,False,True
+boy,handshape,bent index,True,handshape,True,False,True
+boy,handshape,bent middle,True,handshape,True,False,True
+boy,location,moved down 0.4 shoulder widths,False,-,False,True,False
+boy,handshape,bent ring,True,handshape,True,False,True
+boy,palm orientation,palm turned,False,-,False,True,False
+boy,handshape,bent middle,True,handshape,True,False,True
+boy,location,moved down 0.4 shoulder widths,False,-,False,False,True
+boy,movement,extra shaking added,False,-,False,False,True
+boy,palm orientation,palm turned,False,-,False,True,False
+boy,handshape,bent middle,True,handshape,True,False,True
+boy,handshape,bent middle,True,handshape,True,False,True
+boy,location,moved down 0.4 shoulder widths,False,-,False,False,True
+boy,palm orientation,palm turned,False,-,False,True,False
+boy,handshape,bent ring,True,handshape,True,False,True
+boy,movement,movement left out,False,-,False,False,True
+boy,movement,movement left out,False,-,False,False,True
+boy,movement,movement left out,False,-,False,False,True
+boy,palm orientation,palm turned,False,-,False,False,False
+boy,location,moved down 0.4 shoulder widths,False,-,False,False,True
+boy,location,moved down 0.4 shoulder widths,False,-,False,False,True
+boy,handshape,bent middle,True,handshape,True,False,True
+boy,palm orientation,palm turned,False,-,False,True,False
+boy,movement,extra shaking added,False,-,False,False,True
+boy,movement,extra shaking added,True,movement,True,False,True
+boy,handshape,bent ring,True,handshape,True,False,True
+boy,handshape,bent index,True,handshape,True,False,True
+happy,movement,movement left out,False,-,False,False,True
+happy,handshape,bent index,True,handshape,True,False,True
+happy,movement,movement left out,False,-,False,True,False
+happy,location,moved down 0.4 shoulder widths,False,-,False,False,False
+happy,handshape,bent pinky,True,handshape,True,True,False
+happy,location,moved up 0.4 shoulder widths,False,-,False,True,False
+happy,location,moved down 0.4 shoulder widths,False,-,False,True,False
+happy,palm orientation,palm turned,False,-,False,True,False
+happy,movement,extra shaking added,False,-,False,False,True
+happy,handshape,bent middle,True,handshape,True,True,False
+happy,movement,movement left out,False,-,False,False,True
+happy,palm orientation,palm turned,False,-,False,True,False
+happy,location,moved down 0.4 shoulder widths,False,-,False,True,False
+happy,handshape,bent index,True,handshape,True,False,True
+happy,location,moved up 0.4 shoulder widths,False,-,False,True,False
+happy,location,moved down 0.4 shoulder widths,False,-,False,True,False
+happy,movement,movement left out,False,-,False,False,True
+happy,movement,movement left out,False,-,False,False,True
+happy,location,moved down 0.4 shoulder widths,False,-,False,True,False
+happy,location,moved down 0.4 shoulder widths,False,-,False,True,False
+happy,location,moved down 0.4 shoulder widths,False,-,False,True,False
+happy,palm orientation,palm turned,False,-,False,True,False
+happy,palm orientation,palm turned,False,-,False,True,False
+happy,handshape,bent ring,True,handshape,True,False,True
+happy,palm orientation,palm turned,False,-,False,True,False
+happy,handshape,bent pinky,True,handshape,True,False,True
+happy,handshape,bent pinky,True,handshape,True,False,True
+happy,palm orientation,palm turned,False,-,False,True,False
+happy,palm orientation,palm turned,False,-,False,True,False
+happy,location,moved up 0.4 shoulder widths,False,-,False,True,False
+happy,location,moved down 0.4 shoulder widths,False,-,False,True,False
+happy,movement,extra shaking added,False,-,False,False,True
+happy,handshape,bent index,True,handshape,True,False,True
+happy,palm orientation,palm turned,False,-,False,True,False
+happy,location,moved up 0.4 shoulder widths,False,-,False,True,False
+happy,location,moved up 0.4 shoulder widths,False,-,False,True,False
+happy,movement,extra shaking added,False,-,False,False,True
+happy,movement,extra shaking added,False,-,False,False,True
+happy,movement,movement left out,False,-,False,True,False
+happy,palm orientation,palm turned,False,-,False,True,False
+happy,handshape,bent index,True,handshape,True,False,True
+happy,location,moved down 0.4 shoulder widths,False,-,False,True,False
+happy,location,moved down 0.4 shoulder widths,False,-,False,True,False
+happy,handshape,bent middle,True,handshape,True,False,True
+happy,movement,movement left out,False,-,False,False,True
+happy,palm orientation,palm turned,False,-,False,True,False
+happy,palm orientation,palm turned,False,-,False,True,False
+happy,location,moved up 0.4 shoulder widths,True,handshape,False,True,False
+happy,palm orientation,palm turned,False,-,False,False,False
+happy,movement,movement left out,False,-,False,False,True
+happy,palm orientation,palm turned,False,-,False,True,False
+happy,location,moved down 0.4 shoulder widths,False,-,False,True,False
+happy,handshape,bent ring,True,handshape,True,False,True
+happy,handshape,bent pinky,True,handshape,True,False,True
+happy,palm orientation,palm turned,False,-,False,True,False
+happy,location,moved down 0.4 shoulder widths,False,-,False,True,False
+happy,handshape,bent ring,True,handshape,True,False,True
+happy,movement,extra shaking added,False,-,False,False,True
+happy,movement,movement left out,False,-,False,False,True
+happy,palm orientation,palm turned,False,-,False,True,False
+happy,location,moved down 0.4 shoulder widths,False,-,False,True,False
+happy,location,moved down 0.4 shoulder widths,False,-,False,True,False
+happy,palm orientation,palm turned,False,-,False,True,False
+happy,handshape,bent ring,True,handshape,True,False,True
+happy,location,moved up 0.4 shoulder widths,False,-,False,True,False
+happy,palm orientation,palm turned,False,-,False,True,False
+happy,palm orientation,palm turned,False,-,False,True,False
+happy,movement,extra shaking added,False,-,False,False,True
+sad,location,moved down 0.4 shoulder widths,False,-,False,False,True
+sad,movement,movement left out,False,-,False,False,True
+sad,movement,movement left out,True,location,False,False,True
+sad,movement,movement left out,False,-,False,False,False
+sad,movement,movement left out,False,-,False,False,False
+sad,movement,movement left out,True,location,False,False,True
+sad,location,moved up 0.4 shoulder widths,True,location,True,True,False
+sad,location,moved down 0.4 shoulder widths,False,-,False,False,True
+sad,location,moved down 0.4 shoulder widths,True,location,True,True,False
+sad,palm orientation,palm turned,True,location,False,True,False
+sad,movement,extra shaking added,True,movement,True,False,True
+sad,handshape,bent ring,True,handshape,True,False,True
+sad,movement,movement left out,False,-,False,False,True
+sad,palm orientation,palm turned,False,-,False,False,True
+sad,location,moved up 0.4 shoulder widths,True,location,True,True,False
+sad,handshape,bent middle,True,handshape,True,False,True
+sad,movement,movement left out,False,-,False,False,True
+sad,palm orientation,palm turned,True,handshape,False,False,True
+sad,movement,extra shaking added,False,-,False,False,True
+sad,palm orientation,palm turned,False,-,False,False,True
+sad,palm orientation,palm turned,False,-,False,False,False
+sad,location,moved down 0.4 shoulder widths,False,-,False,False,True
+sad,handshape,bent pinky,True,handshape,True,False,True
+sad,movement,extra shaking added,False,-,False,False,True
+sad,palm orientation,palm turned,False,-,False,False,False
+sad,location,moved down 0.4 shoulder widths,False,-,False,False,True
+sad,palm orientation,palm turned,False,-,False,True,False
+sad,movement,movement left out,False,-,False,False,True
+sad,handshape,bent index,True,handshape,True,False,True
+sad,movement,movement left out,False,-,False,False,True
+sad,handshape,bent pinky,True,handshape,True,False,True
+sad,location,moved down 0.4 shoulder widths,True,location,True,False,False
+sad,movement,movement left out,False,-,False,False,True
+sad,movement,extra shaking added,False,-,False,False,True
+sad,handshape,bent ring,True,handshape,True,False,True
+sad,handshape,bent ring,True,handshape,True,False,False
+sad,palm orientation,palm turned,False,-,False,False,True
+sad,handshape,bent pinky,True,handshape,True,True,False
+sad,palm orientation,palm turned,False,-,False,False,True
+sad,movement,extra shaking added,False,-,False,False,True
+sad,location,moved up 0.4 shoulder widths,True,location,True,True,False
+sad,location,moved up 0.4 shoulder widths,True,location,True,False,False
+sad,handshape,bent pinky,True,handshape,True,True,False
+sad,handshape,bent pinky,True,handshape,True,True,False
+sad,location,moved down 0.4 shoulder widths,True,location,True,False,False
+sad,palm orientation,palm turned,False,-,False,True,False
+sad,location,moved down 0.4 shoulder widths,False,-,False,False,True
+sad,movement,extra shaking added,True,movement,True,False,True
+sad,movement,movement left out,False,-,False,False,True
+sad,handshape,bent index,True,handshape,True,False,True
+sad,handshape,bent pinky,True,handshape,True,False,True
+sad,movement,extra shaking added,False,-,False,False,True
+sad,handshape,bent index,True,handshape,True,False,True
+sad,handshape,bent ring,True,handshape,True,False,True
+sad,handshape,bent pinky,True,handshape,True,False,True
+sad,location,moved down 0.4 shoulder widths,True,location,True,False,True
+sad,handshape,bent middle,True,handshape,True,False,True
+sad,palm orientation,palm turned,False,-,False,True,False
+sad,palm orientation,palm turned,False,-,False,True,False
+sad,handshape,bent index,True,handshape,True,False,True
+sad,location,moved down 0.4 shoulder widths,False,-,False,False,True
+sad,handshape,bent ring,True,handshape,True,False,True
+sad,movement,extra shaking added,False,-,False,False,True
+sad,palm orientation,palm turned,False,-,False,True,False
+sad,palm orientation,palm turned,False,-,False,True,False
+sad,location,moved down 0.4 shoulder widths,False,-,False,False,True
+sad,palm orientation,palm turned,False,-,False,False,True
+drink,location,moved up 0.4 shoulder widths,True,location,True,True,False
+drink,palm orientation,palm turned,False,-,False,True,False
+drink,location,moved up 0.4 shoulder widths,True,location,True,True,False
+drink,movement,movement left out,False,-,False,False,True
+drink,handshape,bent middle,True,handshape,True,False,True
+drink,palm orientation,palm turned,True,palm orientation,True,True,False
+drink,movement,extra shaking added,False,-,False,False,True
+drink,movement,extra shaking added,True,movement,True,False,True
+drink,location,moved down 0.4 shoulder widths,False,-,False,False,True
+drink,handshape,bent ring,True,handshape,True,False,True
+drink,movement,extra shaking added,False,-,False,False,True
+drink,palm orientation,palm turned,False,-,False,False,True
+drink,location,moved down 0.4 shoulder widths,False,-,False,False,True
+drink,location,moved up 0.4 shoulder widths,True,location,True,True,False
+drink,handshape,bent pinky,False,-,False,False,True
+drink,handshape,bent ring,True,handshape,True,False,True
+drink,movement,extra shaking added,True,movement,True,False,True
+drink,movement,extra shaking added,False,-,False,False,True
+drink,palm orientation,palm turned,False,-,False,False,True
+drink,handshape,bent pinky,False,-,False,False,True
+drink,handshape,bent index,True,handshape,True,False,True
+drink,palm orientation,palm turned,False,-,False,False,True
+drink,handshape,bent middle,True,handshape,True,False,True
+drink,handshape,bent pinky,False,-,False,False,True
+drink,location,moved down 0.4 shoulder widths,True,location,True,False,True
+drink,location,moved down 0.4 shoulder widths,False,-,False,False,True
+drink,movement,extra shaking added,True,movement,True,False,True
+drink,palm orientation,palm turned,False,-,False,False,True
+drink,handshape,bent index,False,-,False,False,True
+drink,location,moved down 0.4 shoulder widths,False,-,False,False,True
+drink,location,moved down 0.4 shoulder widths,False,-,False,False,True
+drink,location,moved down 0.4 shoulder widths,False,-,False,False,True
+drink,location,moved down 0.4 shoulder widths,True,location,True,False,True
+drink,movement,movement left out,False,-,False,False,True
+drink,movement,movement left out,False,-,False,False,True
+drink,location,moved down 0.4 shoulder widths,False,-,False,False,True
+drink,palm orientation,palm turned,False,-,False,False,True
+drink,handshape,bent pinky,False,-,False,False,True
+drink,location,moved up 0.4 shoulder widths,True,location,True,True,False
+drink,palm orientation,palm turned,False,-,False,False,True
+drink,handshape,bent ring,True,handshape,True,False,True
+drink,movement,movement left out,False,-,False,False,True
+drink,movement,extra shaking added,True,movement,True,False,True
+drink,handshape,bent pinky,True,handshape,True,False,False
+drink,palm orientation,palm turned,False,-,False,True,False
+drink,movement,extra shaking added,False,-,False,False,True
+drink,palm orientation,palm turned,False,-,False,False,True
+drink,palm orientation,palm turned,False,-,False,True,False
+drink,location,moved down 0.4 shoulder widths,False,-,False,False,True
+drink,location,moved down 0.4 shoulder widths,False,-,False,False,True
+drink,handshape,bent index,True,handshape,True,False,True
+drink,location,moved down 0.4 shoulder widths,True,location,True,False,True
+drink,palm orientation,palm turned,False,-,False,True,False
+drink,location,moved down 0.4 shoulder widths,False,-,False,False,False
+drink,palm orientation,palm turned,False,-,False,False,True
+drink,palm orientation,palm turned,False,-,False,False,False
+drink,palm orientation,palm turned,True,palm orientation,True,True,False
+drink,palm orientation,palm turned,False,-,False,False,True
+drink,palm orientation,palm turned,False,-,False,False,True
+drink,handshape,bent middle,True,handshape,True,False,True
+drink,handshape,bent pinky,False,-,False,False,True
+drink,handshape,bent pinky,False,-,False,False,True
+drink,palm orientation,palm turned,True,palm orientation,True,True,False
+drink,movement,movement left out,False,-,False,False,True
+water,handshape,bent middle,True,handshape,True,False,True
+water,movement,extra shaking added,False,-,False,False,True
+water,handshape,bent index,True,handshape,True,True,False
+water,location,moved down 0.4 shoulder widths,False,-,False,False,True
+water,location,moved down 0.4 shoulder widths,True,movement,False,False,True
+water,movement,movement left out,False,-,False,False,True
+water,palm orientation,palm turned,False,-,False,True,False
+water,palm orientation,palm turned,False,-,False,True,False
+water,handshape,bent middle,True,handshape,True,False,True
+water,movement,extra shaking added,False,-,False,False,True
+water,location,moved up 0.4 shoulder widths,False,-,False,True,False
+water,location,moved down 0.4 shoulder widths,False,-,False,False,True
+water,location,moved down 0.4 shoulder widths,False,-,False,False,True
+water,location,moved up 0.4 shoulder widths,False,-,False,True,False
+water,location,moved down 0.4 shoulder widths,False,-,False,False,True
+water,movement,movement left out,False,-,False,False,True
+water,palm orientation,palm turned,True,palm orientation,True,True,False
+water,palm orientation,palm turned,False,-,False,True,False
+water,movement,extra shaking added,False,-,False,False,True
+water,location,moved down 0.4 shoulder widths,False,-,False,False,True
+water,location,moved down 0.4 shoulder widths,False,-,False,False,True
+water,location,moved up 0.4 shoulder widths,False,-,False,True,False
+water,handshape,bent middle,True,handshape,True,True,False
+water,handshape,bent ring,True,handshape,True,False,True
+water,palm orientation,palm turned,False,-,False,True,False
+water,movement,extra shaking added,False,-,False,False,True
+water,movement,movement left out,False,-,False,False,True
+water,handshape,bent ring,True,handshape,True,False,True
+water,handshape,bent pinky,True,handshape,True,False,True
+water,palm orientation,palm turned,False,-,False,True,False
+water,movement,movement left out,False,-,False,True,False
+water,location,moved down 0.4 shoulder widths,False,-,False,False,True
+water,location,moved down 0.4 shoulder widths,True,movement,False,False,True
+water,location,moved down 0.4 shoulder widths,False,-,False,False,True
+water,handshape,bent index,True,handshape,True,False,False
+water,location,moved down 0.4 shoulder widths,False,-,False,False,False
+water,handshape,bent pinky,True,handshape,True,False,True
+water,palm orientation,palm turned,False,-,False,True,False
+water,palm orientation,palm turned,False,-,False,True,False
+water,palm orientation,palm turned,False,-,False,True,False
+water,movement,movement left out,False,-,False,False,True
+water,palm orientation,palm turned,False,-,False,False,False
+water,palm orientation,palm turned,False,-,False,True,False
+water,handshape,bent ring,False,-,False,False,True
+water,movement,movement left out,False,-,False,False,True
+water,movement,extra shaking added,False,-,False,False,True
+water,palm orientation,palm turned,False,-,False,False,True
+water,palm orientation,palm turned,False,-,False,False,True
+water,location,moved up 0.4 shoulder widths,False,-,False,True,False
+water,movement,extra shaking added,False,-,False,False,True
+water,palm orientation,palm turned,False,-,False,False,True
+water,palm orientation,palm turned,False,-,False,False,True
+water,palm orientation,palm turned,False,-,False,False,True
+water,handshape,bent pinky,True,handshape,True,False,True
+water,location,moved down 0.4 shoulder widths,False,-,False,False,True
+water,handshape,bent pinky,True,handshape,True,False,True
+water,handshape,bent pinky,True,handshape,True,False,True
+water,location,moved up 0.4 shoulder widths,False,-,False,True,False
+water,palm orientation,palm turned,False,-,False,False,True
+water,location,moved down 0.4 shoulder widths,False,-,False,False,True
+water,handshape,bent ring,True,handshape,True,False,True
+milk,palm orientation,palm turned,True,location,False,True,False
+milk,palm orientation,palm turned,False,-,False,True,False
+milk,handshape,straightened index,True,handshape,True,False,True
+milk,palm orientation,palm turned,False,-,False,False,True
+milk,location,moved down 0.4 shoulder widths,False,-,False,False,True
+milk,handshape,straightened pinky,True,handshape,True,False,True
+milk,palm orientation,palm turned,False,-,False,False,True
+milk,handshape,straightened pinky,False,-,False,False,True
+milk,location,moved up 0.4 shoulder widths,True,location,True,False,True
+milk,palm orientation,palm turned,False,-,False,False,True
+milk,handshape,straightened middle,False,-,False,False,True
+milk,movement,movement left out,False,-,False,False,True
+milk,palm orientation,palm turned,True,palm orientation,True,True,False
+milk,handshape,straightened index,False,-,False,False,True
+milk,movement,movement left out,False,-,False,False,True
+milk,location,moved up 0.4 shoulder widths,False,-,False,False,True
+milk,location,moved down 0.4 shoulder widths,False,-,False,False,False
+milk,movement,movement left out,False,-,False,False,True
+milk,palm orientation,palm turned,False,-,False,True,False
+milk,location,moved up 0.4 shoulder widths,False,-,False,False,True
+milk,movement,extra shaking added,False,-,False,False,True
+milk,palm orientation,palm turned,True,palm orientation,True,True,False
+milk,movement,extra shaking added,True,handshape,False,False,True
+milk,handshape,straightened index,False,-,False,False,True
+milk,handshape,straightened index,False,-,False,False,True
+milk,location,moved down 0.4 shoulder widths,False,-,False,False,False
+milk,location,moved down 0.4 shoulder widths,False,-,False,False,True
+milk,palm orientation,palm turned,False,-,False,True,False
+milk,palm orientation,palm turned,False,-,False,True,False
+milk,handshape,straightened pinky,False,-,False,False,True
+milk,movement,extra shaking added,False,-,False,True,False
+milk,handshape,straightened middle,False,-,False,False,True
+milk,movement,extra shaking added,False,-,False,False,True
+milk,location,moved down 0.4 shoulder widths,True,location,True,True,False
+milk,location,moved down 0.4 shoulder widths,False,-,False,False,False
+milk,handshape,straightened ring,True,handshape,True,False,True
+milk,handshape,straightened index,False,-,False,False,True
+milk,palm orientation,palm turned,False,-,False,True,False
+milk,movement,movement left out,False,-,False,True,False
+milk,location,moved down 0.4 shoulder widths,False,-,False,True,False
+milk,movement,movement left out,True,handshape,False,False,True
+milk,handshape,straightened middle,True,handshape,True,False,True
+milk,location,moved up 0.4 shoulder widths,False,-,False,False,False
+milk,location,moved up 0.4 shoulder widths,True,location,True,False,False
+milk,handshape,straightened pinky,True,handshape,True,False,True
+milk,palm orientation,palm turned,False,-,False,True,False
+milk,location,moved down 0.4 shoulder widths,False,-,False,False,True
+milk,movement,extra shaking added,False,-,False,False,True
+milk,location,moved down 0.4 shoulder widths,True,location,True,False,False
+milk,palm orientation,palm turned,True,palm orientation,True,True,False
+milk,location,moved up 0.4 shoulder widths,True,handshape,False,False,True
+milk,movement,extra shaking added,True,handshape,False,False,True
+milk,movement,movement left out,False,-,False,False,True
+milk,location,moved up 0.4 shoulder widths,False,-,False,False,True
+milk,movement,extra shaking added,False,-,False,False,True
+milk,handshape,straightened pinky,False,-,False,False,True
+milk,palm orientation,palm turned,False,-,False,True,False
+milk,movement,extra shaking added,False,-,False,False,True
+food,handshape,bent index,False,-,False,False,False
+food,palm orientation,palm turned,False,-,False,True,False
+food,handshape,bent middle,True,handshape,True,False,True
+food,handshape,bent pinky,True,handshape,True,False,True
+food,handshape,bent ring,True,handshape,True,False,True
+food,palm orientation,palm turned,True,palm orientation,True,True,False
+food,handshape,bent index,True,handshape,True,False,True
+food,movement,extra shaking added,True,movement,True,False,True
+food,handshape,bent middle,True,handshape,True,False,True
+food,location,moved down 0.4 shoulder widths,False,-,False,True,False
+food,handshape,bent middle,True,handshape,True,False,True
+food,palm orientation,palm turned,False,-,False,True,False
+food,movement,extra shaking added,True,movement,True,False,True
+food,movement,movement left out,False,-,False,True,False
+food,handshape,bent ring,True,handshape,True,False,True
+food,handshape,bent middle,True,handshape,True,False,True
+food,location,moved down 0.4 shoulder widths,False,-,False,False,True
+food,location,moved down 0.4 shoulder widths,False,-,False,False,False
+food,handshape,bent ring,True,handshape,True,False,True
+food,movement,movement left out,False,-,False,False,True
+food,location,moved down 0.4 shoulder widths,True,location,True,True,False
+food,movement,movement left out,False,-,False,False,True
+food,handshape,bent middle,True,handshape,True,False,False
+food,palm orientation,palm turned,False,-,False,True,False
+food,movement,movement left out,False,-,False,False,True
+food,palm orientation,palm turned,False,-,False,True,False
+food,movement,movement left out,False,-,False,False,True
+food,palm orientation,palm turned,False,-,False,True,False
+food,palm orientation,palm turned,False,-,False,True,False
+food,palm orientation,palm turned,False,-,False,True,False
+food,movement,extra shaking added,True,movement,True,False,True
+food,palm orientation,palm turned,False,-,False,True,False
+food,handshape,bent index,False,-,False,False,False
+food,location,moved up 0.4 shoulder widths,False,-,False,False,True
+food,location,moved down 0.4 shoulder widths,False,-,False,True,False
+food,handshape,bent middle,True,handshape,True,False,True
+food,location,moved down 0.4 shoulder widths,True,location,True,True,False
+food,movement,movement left out,False,-,False,False,True
+food,handshape,bent ring,True,handshape,True,False,True
+food,handshape,bent ring,True,handshape,True,False,True
+food,handshape,bent middle,True,handshape,True,False,True
+food,handshape,bent index,False,-,False,True,False
+food,handshape,bent ring,True,handshape,True,True,False
+food,handshape,bent ring,True,handshape,True,False,True
+food,location,moved down 0.4 shoulder widths,False,-,False,True,False
+food,palm orientation,palm turned,False,-,False,False,False
+food,location,moved down 0.4 shoulder widths,False,-,False,False,True
+food,movement,extra shaking added,True,movement,True,False,True
+food,palm orientation,palm turned,False,-,False,False,False
+food,handshape,bent pinky,True,handshape,True,False,True
+food,handshape,bent pinky,True,handshape,True,False,True
+food,palm orientation,palm turned,False,-,False,True,False
+food,movement,movement left out,False,-,False,False,True
+food,handshape,bent ring,True,handshape,True,False,True
+hungry,movement,extra shaking added,True,handshape,False,True,False
+hungry,handshape,bent ring,True,handshape,True,False,True
+hungry,location,moved down 0.4 shoulder widths,False,-,False,False,True
+hungry,movement,movement left out,False,-,False,True,False
+hungry,location,moved down 0.4 shoulder widths,False,-,False,False,True
+hungry,location,moved down 0.4 shoulder widths,False,-,False,True,False
+hungry,location,moved down 0.4 shoulder widths,False,-,False,False,True
+hungry,palm orientation,palm turned,False,-,False,True,False
+hungry,location,moved up 0.4 shoulder widths,False,-,False,False,True
+hungry,location,moved up 0.4 shoulder widths,False,-,False,True,False
+hungry,location,moved up 0.4 shoulder widths,False,-,False,False,True
+hungry,handshape,bent middle,True,handshape,True,False,True
+hungry,palm orientation,palm turned,False,-,False,False,True
+hungry,movement,movement left out,False,-,False,False,True
+hungry,movement,movement left out,False,-,False,False,True
+hungry,movement,extra shaking added,False,-,False,False,True
+hungry,location,moved down 0.4 shoulder widths,False,-,False,False,True
+hungry,movement,movement left out,True,handshape,False,False,True
+hungry,palm orientation,palm turned,False,-,False,False,False
+hungry,location,moved down 0.4 shoulder widths,False,-,False,False,True
+hungry,movement,movement left out,False,-,False,False,True
+hungry,movement,extra shaking added,True,movement,True,False,True
+hungry,handshape,bent pinky,True,handshape,True,False,True
+hungry,location,moved down 0.4 shoulder widths,False,-,False,False,True
+hungry,location,moved down 0.4 shoulder widths,False,-,False,False,True
+hungry,movement,extra shaking added,True,movement,True,False,True
+hungry,palm orientation,palm turned,True,handshape,False,True,False
+hungry,palm orientation,palm turned,False,-,False,True,False
+hungry,palm orientation,palm turned,False,-,False,True,False
+hungry,movement,movement left out,False,-,False,False,True
+hungry,location,moved down 0.4 shoulder widths,False,-,False,False,True
+hungry,location,moved up 0.4 shoulder widths,False,-,False,True,False
+hungry,location,moved down 0.4 shoulder widths,False,-,False,False,False
+hungry,movement,extra shaking added,False,-,False,False,True
+hungry,handshape,bent index,True,handshape,True,False,True
+hungry,palm orientation,palm turned,False,-,False,True,False
+hungry,palm orientation,palm turned,False,-,False,True,False
+hungry,movement,extra shaking added,True,movement,True,False,True
+hungry,location,moved down 0.4 shoulder widths,True,handshape,False,False,True
+hungry,palm orientation,palm turned,False,-,False,False,True
+hungry,movement,extra shaking added,True,movement,True,False,True
+hungry,palm orientation,palm turned,False,-,False,False,False
+hungry,location,moved up 0.4 shoulder widths,False,-,False,True,False
+hungry,location,moved up 0.4 shoulder widths,False,-,False,True,False
+hungry,location,moved up 0.4 shoulder widths,False,-,False,True,False
+hungry,location,moved up 0.4 shoulder widths,False,-,False,True,False
+hungry,handshape,bent ring,True,handshape,True,False,True
+hungry,handshape,bent ring,True,handshape,True,False,True
+hungry,palm orientation,palm turned,False,-,False,False,True
+hungry,palm orientation,palm turned,False,-,False,True,False
+hungry,palm orientation,palm turned,False,-,False,False,False
+hungry,movement,extra shaking added,True,movement,True,False,True
+hungry,location,moved down 0.4 shoulder widths,False,-,False,False,True
+hungry,movement,extra shaking added,True,movement,True,False,False
+hungry,location,moved down 0.4 shoulder widths,True,handshape,False,False,True
+sleep,location,moved down 0.4 shoulder widths,False,-,False,False,True
+sleep,movement,extra shaking added,True,movement,True,False,True
+sleep,palm orientation,palm turned,False,-,False,True,False
+sleep,location,moved up 0.4 shoulder widths,True,location,True,False,False
+sleep,location,moved down 0.4 shoulder widths,False,-,False,True,False
+sleep,location,moved down 0.4 shoulder widths,False,-,False,True,False
+sleep,palm orientation,palm turned,False,-,False,True,False
+sleep,handshape,bent index,True,handshape,True,False,True
+sleep,movement,movement left out,False,-,False,False,True
+sleep,movement,extra shaking added,True,movement,True,False,True
+sleep,movement,extra shaking added,True,movement,True,False,True
+sleep,location,moved down 0.4 shoulder widths,True,location,True,False,True
+sleep,palm orientation,palm turned,False,-,False,True,False
+sleep,location,moved down 0.4 shoulder widths,False,-,False,False,True
+sleep,handshape,bent middle,True,handshape,True,False,True
+sleep,location,moved up 0.4 shoulder widths,False,-,False,False,True
+sleep,movement,movement left out,True,handshape,False,False,True
+sleep,movement,extra shaking added,False,-,False,False,True
+sleep,handshape,bent index,False,-,False,False,True
+sleep,palm orientation,palm turned,False,-,False,True,False
+sleep,palm orientation,palm turned,True,palm orientation,True,True,False
+sleep,handshape,bent ring,True,handshape,True,False,True
+sleep,movement,extra shaking added,True,movement,True,False,True
+sleep,palm orientation,palm turned,True,palm orientation,True,True,False
+sleep,palm orientation,palm turned,False,-,False,True,False
+sleep,palm orientation,palm turned,True,palm orientation,True,True,False
+sleep,location,moved down 0.4 shoulder widths,False,-,False,False,True
+sleep,handshape,bent middle,True,handshape,True,False,True
+sleep,location,moved down 0.4 shoulder widths,True,movement,False,True,False
+sleep,location,moved down 0.4 shoulder widths,False,-,False,True,False
+sleep,palm orientation,palm turned,False,-,False,False,True
+sleep,handshape,bent middle,True,handshape,True,False,True
+sleep,movement,movement left out,False,-,False,False,True
+sleep,movement,movement left out,False,-,False,False,True
+sleep,location,moved up 0.4 shoulder widths,True,movement,False,True,False
+sleep,location,moved down 0.4 shoulder widths,False,-,False,False,True
+sleep,movement,movement left out,False,-,False,False,True
+sleep,location,moved up 0.4 shoulder widths,True,location,True,False,True
+sleep,handshape,bent index,False,-,False,False,True
+sleep,palm orientation,palm turned,False,-,False,False,False
+sleep,movement,extra shaking added,False,-,False,False,True
+sleep,palm orientation,palm turned,False,-,False,True,False
+sleep,location,moved up 0.4 shoulder widths,True,location,True,False,True
+sleep,movement,movement left out,False,-,False,False,True
+sleep,location,moved up 0.4 shoulder widths,True,location,True,False,True
+sleep,movement,extra shaking added,False,-,False,False,True
+sleep,location,moved up 0.4 shoulder widths,False,-,False,False,True
+sleep,palm orientation,palm turned,False,-,False,True,False
+sleep,movement,movement left out,False,-,False,False,True
+sleep,movement,movement left out,False,-,False,False,True
+home,palm orientation,palm turned,False,-,False,True,False
+home,movement,extra shaking added,True,movement,True,False,True
+home,handshape,bent pinky,True,handshape,True,False,True
+home,movement,movement left out,False,-,False,False,True
+home,movement,extra shaking added,True,movement,True,False,True
+home,handshape,straightened index,True,handshape,True,False,True
+home,location,moved down 0.4 shoulder widths,False,-,False,False,True
+home,handshape,straightened index,True,handshape,True,False,True
+home,handshape,straightened index,True,handshape,True,False,True
+home,palm orientation,palm turned,False,-,False,True,False
+home,movement,movement left out,True,handshape,False,True,False
+home,location,moved up 0.4 shoulder widths,True,location,True,False,True
+home,handshape,straightened middle,True,handshape,True,False,True
+home,palm orientation,palm turned,False,-,False,True,False
+home,handshape,straightened middle,True,handshape,True,False,True
+home,palm orientation,palm turned,False,-,False,True,False
+home,movement,extra shaking added,True,movement,True,False,True
+home,handshape,bent pinky,True,handshape,True,False,False
+home,palm orientation,palm turned,False,-,False,True,False
+home,handshape,straightened index,True,handshape,True,False,True
+home,palm orientation,palm turned,False,-,False,True,False
+home,location,moved up 0.4 shoulder widths,True,location,True,False,True
+home,handshape,straightened index,True,handshape,True,False,True
+home,movement,extra shaking added,True,movement,True,False,True
+home,location,moved down 0.4 shoulder widths,False,-,False,False,True
+home,handshape,bent ring,True,handshape,True,False,True
+home,movement,movement left out,False,-,False,False,True
+home,location,moved down 0.4 shoulder widths,True,location,True,False,True
+home,location,moved down 0.4 shoulder widths,True,location,True,False,True
+home,location,moved down 0.4 shoulder widths,True,location,True,False,True
+home,palm orientation,palm turned,False,-,False,True,False
+home,movement,extra shaking added,True,movement,True,False,True
+home,palm orientation,palm turned,False,-,False,True,False
+home,location,moved down 0.4 shoulder widths,False,-,False,False,True
+home,location,moved down 0.4 shoulder widths,True,location,True,False,True
+home,movement,movement left out,False,-,False,False,True
+home,movement,movement left out,False,-,False,False,True
+home,palm orientation,palm turned,True,handshape,False,True,False
+home,location,moved up 0.4 shoulder widths,False,-,False,True,False
+home,handshape,straightened index,True,handshape,True,False,True
+home,handshape,bent ring,True,handshape,True,False,True
+home,location,moved down 0.4 shoulder widths,True,location,True,False,True
+home,location,moved down 0.4 shoulder widths,True,location,True,False,True
+home,location,moved up 0.4 shoulder widths,False,-,False,False,True
+home,location,moved down 0.4 shoulder widths,True,location,True,False,True
+home,location,moved down 0.4 shoulder widths,True,location,True,True,False
+home,palm orientation,palm turned,False,-,False,True,False
+home,palm orientation,palm turned,False,-,False,True,False
+home,handshape,straightened index,True,handshape,True,False,True
+home,handshape,straightened index,True,handshape,True,True,False
+home,palm orientation,palm turned,False,-,False,True,False
+home,location,moved down 0.4 shoulder widths,True,location,True,False,True
+home,handshape,bent ring,True,handshape,True,False,True
+home,palm orientation,palm turned,False,-,False,False,True
+home,movement,extra shaking added,True,movement,True,False,True
+home,location,moved down 0.4 shoulder widths,True,location,True,False,True
+home,handshape,straightened index,True,handshape,True,False,True
+home,palm orientation,palm turned,False,-,False,True,False
+home,palm orientation,palm turned,False,-,False,True,False
+home,location,moved down 0.4 shoulder widths,True,location,True,False,True
+home,location,moved down 0.4 shoulder widths,True,location,True,False,True
+home,movement,movement left out,False,-,False,False,True
+home,handshape,straightened index,True,handshape,True,False,True
+home,palm orientation,palm turned,False,-,False,True,False
+home,handshape,straightened index,True,handshape,True,False,True
+home,handshape,straightened index,True,handshape,True,False,True
+home,location,moved up 0.4 shoulder widths,True,location,True,False,True
+home,movement,movement left out,False,-,False,False,True
+home,palm orientation,palm turned,False,-,False,True,False
+home,palm orientation,palm turned,False,-,False,True,False
+finish,movement,movement left out,True,handshape,False,True,False
+finish,palm orientation,palm turned,False,-,False,False,True
+finish,movement,movement left out,False,-,False,False,True
+finish,location,moved down 0.4 shoulder widths,True,movement,False,False,True
+finish,handshape,bent ring,True,handshape,True,False,True
+finish,movement,movement left out,True,handshape,False,True,False
+finish,palm orientation,palm turned,False,-,False,True,False
+finish,palm orientation,palm turned,False,-,False,False,True
+finish,location,moved down 0.4 shoulder widths,False,-,False,False,True
+finish,palm orientation,palm turned,False,-,False,False,True
+finish,palm orientation,palm turned,False,-,False,False,True
+finish,palm orientation,palm turned,False,-,False,False,True
+finish,location,moved up 0.4 shoulder widths,True,location,True,True,False
+finish,location,moved down 0.4 shoulder widths,False,-,False,True,False
+finish,location,moved down 0.4 shoulder widths,False,-,False,True,False
+finish,movement,movement left out,False,-,False,False,True
+finish,palm orientation,palm turned,False,-,False,False,True
+finish,handshape,bent pinky,True,handshape,True,False,True
+finish,location,moved down 0.4 shoulder widths,False,-,False,False,True
+finish,location,moved down 0.4 shoulder widths,True,movement,False,False,False
+finish,palm orientation,palm turned,False,-,False,True,False
+finish,palm orientation,palm turned,False,-,False,False,True
+finish,palm orientation,palm turned,False,-,False,True,False
+finish,movement,extra shaking added,False,-,False,True,False
+finish,location,moved down 0.4 shoulder widths,False,-,False,False,True
+finish,movement,extra shaking added,False,-,False,False,True
+finish,movement,movement left out,False,-,False,False,True
+finish,location,moved down 0.4 shoulder widths,False,-,False,True,False
+finish,handshape,bent index,True,handshape,True,True,False
+finish,movement,extra shaking added,False,-,False,False,True
+finish,movement,movement left out,False,-,False,False,True
+finish,palm orientation,palm turned,False,-,False,False,True
+finish,location,moved down 0.4 shoulder widths,False,-,False,False,True
+finish,handshape,bent ring,True,handshape,True,True,False
+finish,handshape,bent ring,True,handshape,True,False,True
+finish,movement,extra shaking added,False,-,False,False,True
+finish,movement,movement left out,False,-,False,False,True
+finish,palm orientation,palm turned,False,-,False,False,True
+finish,handshape,bent index,True,handshape,True,False,True
+finish,handshape,bent ring,True,handshape,True,False,True
+finish,movement,extra shaking added,False,-,False,False,True
+finish,movement,movement left out,False,-,False,False,True
+finish,handshape,bent ring,True,handshape,True,True,False
+finish,location,moved down 0.4 shoulder widths,False,-,False,False,True
+finish,location,moved down 0.4 shoulder widths,False,-,False,False,True
+finish,handshape,bent pinky,True,handshape,True,False,True
+finish,handshape,bent pinky,True,handshape,True,False,True
+finish,handshape,bent index,True,handshape,True,False,False
+finish,handshape,bent ring,True,handshape,True,False,True
+finish,location,moved down 0.4 shoulder widths,False,-,False,False,True
+finish,movement,movement left out,False,-,False,False,True
+finish,location,moved up 0.4 shoulder widths,True,location,True,False,False
+finish,palm orientation,palm turned,False,-,False,True,False
+finish,location,moved down 0.4 shoulder widths,False,-,False,False,True
+finish,handshape,bent ring,True,handshape,True,False,True
+finish,palm orientation,palm turned,False,-,False,False,True
+finish,handshape,bent pinky,True,handshape,True,False,True
+finish,handshape,bent ring,True,handshape,True,False,True
+finish,movement,movement left out,False,-,False,False,True
+finish,handshape,bent ring,True,handshape,True,False,True
+finish,movement,extra shaking added,False,-,False,False,True
+finish,location,moved down 0.4 shoulder widths,False,-,False,False,True
+finish,palm orientation,palm turned,False,-,False,False,True
+finish,movement,extra shaking added,False,-,False,False,True
+where,palm orientation,palm turned,False,-,False,False,True
+where,palm orientation,palm turned,False,-,False,True,False
+where,palm orientation,palm turned,False,-,False,False,False
+where,movement,movement left out,False,-,False,False,True
+where,location,moved down 0.4 shoulder widths,False,-,False,False,True
+where,movement,extra shaking added,False,-,False,True,False
+where,handshape,bent index,False,-,False,True,False
+where,location,moved down 0.4 shoulder widths,True,movement,False,False,True
+where,palm orientation,palm turned,False,-,False,False,False
+where,movement,extra shaking added,False,-,False,False,True
+where,movement,movement left out,False,-,False,False,True
+where,handshape,straightened middle,False,-,False,False,True
+where,palm orientation,palm turned,False,-,False,False,False
+where,handshape,straightened middle,False,-,False,False,True
+where,location,moved down 0.4 shoulder widths,False,-,False,False,True
+where,handshape,bent index,False,-,False,False,True
+where,movement,movement left out,False,-,False,False,True
+where,movement,movement left out,False,-,False,False,True
+where,palm orientation,palm turned,False,-,False,False,False
+where,location,moved down 0.4 shoulder widths,False,-,False,False,True
+where,location,moved down 0.4 shoulder widths,False,-,False,False,True
+where,movement,movement left out,False,-,False,False,True
+where,handshape,straightened ring,True,handshape,True,False,True
+where,movement,extra shaking added,False,-,False,False,True
+where,handshape,straightened middle,False,-,False,False,True
+where,handshape,straightened ring,True,handshape,True,False,True
+where,handshape,straightened ring,True,handshape,True,False,True
+where,movement,extra shaking added,False,-,False,False,True
+where,handshape,bent index,True,handshape,True,True,False
+where,palm orientation,palm turned,False,-,False,False,False
+where,movement,extra shaking added,False,-,False,False,True
+where,palm orientation,palm turned,False,-,False,True,False
+where,location,moved down 0.4 shoulder widths,False,-,False,False,True
+where,handshape,straightened middle,False,-,False,False,True
+where,handshape,bent index,False,-,False,False,True
+where,palm orientation,palm turned,False,-,False,False,True
+where,location,moved down 0.4 shoulder widths,False,-,False,False,True
+where,handshape,bent index,True,handshape,True,True,False
+where,location,moved down 0.4 shoulder widths,False,-,False,False,True
+where,location,moved up 0.4 shoulder widths,False,-,False,False,True
+where,movement,movement left out,False,-,False,False,True
+where,palm orientation,palm turned,False,-,False,False,False
+where,location,moved down 0.4 shoulder widths,False,-,False,False,True
+where,handshape,bent index,False,-,False,False,True
+where,location,moved up 0.4 shoulder widths,False,-,False,True,False
+where,movement,movement left out,False,-,False,False,True
+where,palm orientation,palm turned,False,-,False,True,False
+where,location,moved down 0.4 shoulder widths,False,-,False,False,True
+where,location,moved down 0.4 shoulder widths,False,-,False,False,True
+where,handshape,bent index,True,handshape,True,True,False
+where,palm orientation,palm turned,False,-,False,False,True
+where,location,moved down 0.4 shoulder widths,False,-,False,False,True
+where,handshape,straightened middle,False,-,False,False,True
+where,palm orientation,palm turned,False,-,False,True,False
+where,location,moved up 0.4 shoulder widths,False,-,False,False,True
+where,movement,extra shaking added,False,-,False,False,True
+where,location,moved down 0.4 shoulder widths,False,-,False,False,True
+where,location,moved down 0.4 shoulder widths,False,-,False,False,True
+where,location,moved up 0.4 shoulder widths,False,-,False,True,False
+where,handshape,straightened middle,False,-,False,False,True
+where,movement,movement left out,False,-,False,False,True
+where,movement,movement left out,False,-,False,False,True
+where,palm orientation,palm turned,False,-,False,False,True
+where,handshape,straightened middle,False,-,False,False,True
+where,movement,movement left out,False,-,False,False,True
+where,palm orientation,palm turned,False,-,False,False,True
+where,palm orientation,palm turned,False,-,False,False,True
+red,movement,extra shaking added,True,location,False,False,False
+red,handshape,straightened middle,True,location,False,False,True
+red,palm orientation,palm turned,True,palm orientation,True,True,False
+red,location,moved down 0.4 shoulder widths,True,location,True,False,True
+red,palm orientation,palm turned,True,palm orientation,True,True,False
+red,palm orientation,palm turned,False,-,False,False,False
+red,palm orientation,palm turned,True,palm orientation,True,True,False
+red,handshape,straightened pinky,True,handshape,True,False,True
+red,movement,extra shaking added,False,-,False,False,True
+red,handshape,straightened ring,True,handshape,True,False,True
+red,movement,movement left out,False,-,False,False,True
+red,location,moved down 0.4 shoulder widths,False,-,False,False,True
+red,location,moved down 0.4 shoulder widths,False,-,False,False,True
+red,location,moved down 0.4 shoulder widths,True,location,True,False,True
+red,movement,movement left out,True,handshape,False,False,True
+red,movement,extra shaking added,True,handshape,False,False,True
+red,palm orientation,palm turned,False,-,False,True,False
+red,location,moved down 0.4 shoulder widths,True,location,True,False,False
+red,location,moved up 0.4 shoulder widths,True,location,True,False,True
+red,palm orientation,palm turned,False,-,False,True,False
+red,location,moved down 0.4 shoulder widths,True,location,True,False,True
+red,location,moved down 0.4 shoulder widths,True,location,True,False,False
+red,movement,movement left out,False,-,False,False,True
+red,palm orientation,palm turned,False,-,False,False,False
+red,movement,extra shaking added,True,handshape,False,False,True
+red,palm orientation,palm turned,False,-,False,True,False
+red,movement,extra shaking added,False,-,False,False,True
+red,palm orientation,palm turned,False,-,False,True,False
+red,handshape,straightened middle,False,-,False,False,True
+red,movement,extra shaking added,False,-,False,False,True
+red,palm orientation,palm turned,False,-,False,False,False
+red,handshape,straightened pinky,True,handshape,True,True,False
+red,palm orientation,palm turned,False,-,False,True,False
+red,location,moved up 0.4 shoulder widths,True,location,True,True,False
+red,palm orientation,palm turned,False,-,False,True,False
+red,palm orientation,palm turned,True,palm orientation,True,True,False
+red,location,moved down 0.4 shoulder widths,True,location,True,False,True
+red,palm orientation,palm turned,False,-,False,True,False
+red,handshape,straightened pinky,False,-,False,False,True
+red,location,moved up 0.4 shoulder widths,True,location,True,True,False
+red,handshape,straightened ring,False,-,False,False,True
+red,palm orientation,palm turned,False,-,False,False,False
+red,palm orientation,palm turned,False,-,False,False,True
+red,movement,movement left out,False,-,False,False,True
+red,movement,extra shaking added,False,-,False,False,True
+red,movement,movement left out,False,-,False,False,True
+red,palm orientation,palm turned,False,-,False,False,False
+red,location,moved down 0.4 shoulder widths,True,location,True,False,True
+red,movement,extra shaking added,False,-,False,False,True
+red,palm orientation,palm turned,False,-,False,False,False
+red,handshape,straightened ring,False,-,False,False,True
+red,palm orientation,palm turned,False,-,False,True,False
+red,handshape,straightened middle,False,-,False,False,True
+red,location,moved down 0.4 shoulder widths,True,location,True,False,True
+red,movement,extra shaking added,False,-,False,False,True
+red,palm orientation,palm turned,False,-,False,False,True
+red,location,moved down 0.4 shoulder widths,True,location,True,False,True
+blue,palm orientation,palm turned,False,-,False,False,True
+blue,location,moved up 0.4 shoulder widths,True,location,True,False,True
+blue,movement,movement left out,False,-,False,False,True
+blue,location,moved down 0.4 shoulder widths,False,-,False,False,True
+blue,handshape,bent pinky,True,handshape,True,False,True
+blue,movement,extra shaking added,False,-,False,False,True
+blue,movement,movement left out,False,-,False,False,True
+blue,location,moved down 0.4 shoulder widths,False,-,False,False,True
+blue,handshape,bent middle,True,handshape,True,False,False
+blue,palm orientation,palm turned,False,-,False,False,False
+blue,palm orientation,palm turned,False,-,False,False,True
+blue,movement,extra shaking added,False,-,False,False,True
+blue,handshape,bent ring,True,handshape,True,False,True
+blue,movement,extra shaking added,False,-,False,False,True
+blue,handshape,bent ring,True,handshape,True,True,False
+blue,handshape,bent pinky,True,handshape,True,False,True
+blue,palm orientation,palm turned,False,-,False,True,False
+blue,palm orientation,palm turned,False,-,False,True,False
+blue,movement,extra shaking added,False,-,False,False,True
+blue,movement,extra shaking added,False,-,False,False,True
+blue,palm orientation,palm turned,False,-,False,True,False
+blue,handshape,bent middle,True,handshape,True,True,False
+blue,handshape,bent index,True,handshape,True,False,True
+blue,handshape,bent middle,True,handshape,True,True,False
+blue,location,moved up 0.4 shoulder widths,False,-,False,True,False
+blue,movement,extra shaking added,False,-,False,False,False
+blue,movement,movement left out,False,-,False,False,True
+blue,location,moved down 0.4 shoulder widths,True,handshape,False,True,False
+blue,location,moved down 0.4 shoulder widths,False,-,False,False,True
+blue,location,moved up 0.4 shoulder widths,False,-,False,False,True
+blue,palm orientation,palm turned,False,-,False,True,False
+blue,location,moved down 0.4 shoulder widths,False,-,False,True,False
+blue,palm orientation,palm turned,False,-,False,False,True
+blue,location,moved up 0.4 shoulder widths,False,-,False,False,True
+blue,movement,movement left out,False,-,False,False,True
+blue,palm orientation,palm turned,False,-,False,False,False
+blue,location,moved up 0.4 shoulder widths,False,-,False,True,False
+blue,movement,extra shaking added,False,-,False,False,True
+blue,movement,movement left out,False,-,False,False,True
+blue,movement,extra shaking added,False,-,False,False,True
+blue,palm orientation,palm turned,False,-,False,True,False
+blue,palm orientation,palm turned,False,-,False,True,False
+blue,handshape,bent middle,True,handshape,True,False,True
+blue,palm orientation,palm turned,False,-,False,True,False
+blue,movement,movement left out,False,-,False,False,True
+blue,palm orientation,palm turned,False,-,False,True,False
+blue,location,moved down 0.4 shoulder widths,False,-,False,False,True
+blue,palm orientation,palm turned,False,-,False,True,False

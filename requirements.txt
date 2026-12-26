@@ -1,0 +1,16 @@
+# Notebooks. Google Colab already has everything except mediapipe, pillow-heif and remotezip.
+mediapipe>=0.10.14        # also installs opencv
+numpy
+pandas
+pyarrow
+scipy
+scikit-learn>=1.6.1       # the saved letter models were made with 1.6.1
+joblib
+torch
+matplotlib
+tqdm
+kaggle                    # dataset downloads (01, 04)
+pillow
+pillow-heif               # iPhone HEIC photos (02b, 03b)
+remotezip                 # ASL Citizen download (06)
+jupyter

@@ -1,0 +1,144 @@
+{
+ "run": "full",
+ "trim_rest": 0.6,
+ "video_root": "/content/drive/MyDrive/Machine Learning Project/handsign/video",
+ "clips": 43,
+ "usable": 43,
+ "aspect": 1.2898960585095016,
+ "recognition": {
+  "GRU": {
+   "two-handed (correct)": {
+    "k": 5,
+    "n": 15,
+    "rate": 0.3333333333333333
+   },
+   "correct clips": {
+    "k": 7,
+    "n": 8,
+    "rate": 0.875
+   },
+   "mistake clips": {
+    "k": 8,
+    "n": 20,
+    "rate": 0.4
+   }
+  },
+  "Transformer time+geo": {
+   "two-handed (correct)": {
+    "k": 9,
+    "n": 15,
+    "rate": 0.6
+   },
+   "correct clips": {
+    "k": 8,
+    "n": 8,
+    "rate": 1.0
+   },
+   "mistake clips": {
+    "k": 10,
+    "n": 20,
+    "rate": 0.5
+   }
+  }
+ },
+ "coach": {
+  "false_flags": {
+   "k": 3,
+   "n": 8,
+   "rate": 0.375
+  },
+  "detection": {
+   "k": 13,
+   "n": 20,
+   "rate": 0.65
+  },
+  "right_part_first": {
+   "k": 10,
+   "n": 20,
+   "rate": 0.5
+  },
+  "skipped": 0,
+  "right_part_flagged": {
+   "k": 10,
+   "n": 20,
+   "rate": 0.5
+  },
+  "by_part": {
+   "handshape": {
+    "clips": 10,
+    "detected": 0.9,
+    "right_first": 0.7,
+    "right_flagged": 0.7
+   },
+   "location": {
+    "clips": 5,
+    "detected": 0.2,
+    "right_first": 0.2,
+    "right_flagged": 0.2
+   },
+   "movement": {
+    "clips": 4,
+    "detected": 0.5,
+    "right_first": 0.5,
+    "right_flagged": 0.5
+   },
+   "palm orientation": {
+    "clips": 1,
+    "detected": 1.0,
+    "right_first": 0.0,
+    "right_flagged": 0.0
+   }
+  }
+ },
+ "baseline_unsure": {
+  "GRU": {
+   "false_flags": {
+    "k": 0,
+    "n": 8,
+    "rate": 0.0
+   },
+   "detection": {
+    "k": 11,
+    "n": 20,
+    "rate": 0.55
+   },
+   "threshold": 0.06700824201107025
+  },
+  "Transformer time+geo": {
+   "false_flags": {
+    "k": 0,
+    "n": 8,
+    "rate": 0.0
+   },
+   "detection": {
+    "k": 10,
+    "n": 20,
+    "rate": 0.5
+   },
+   "threshold": 0.13055239617824554
+  }
+ },
+ "coach_version": 4,
+ "paired_handled": {
+  "k": 5,
+  "n": 20,
+  "rate": 0.25
+ },
+ "skipped_two_handed": {
+  "k": 10,
+  "n": 15,
+  "rate": 0.6666666666666666
+ },
+ "personalization_same_rule": {
+  "forced_choice": {
+   "usual": 14,
+   "own_clip": 13,
+   "n": 20
+  },
+  "alert_first": {
+   "usual": 10,
+   "own_clip": 11,
+   "n": 20
+  }
+ }
+}

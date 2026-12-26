@@ -1,0 +1,116 @@
+{
+  "version": 2,
+  "method": "mahalanobis",
+  "palm_sign": 1.0,
+  "target_false_flag": 0.05,
+  "mistake_size": {
+    "bend": 40,
+    "thumb": 35,
+    "spread": 20,
+    "palm_turn": 60,
+    "palm_tilt": 40
+  },
+  "test_hands": 2600,
+  "validation_comparison": {
+    "ranges": {
+      "false-flag rate": 0.05,
+      "detection rate": 0.4623076923076923,
+      "top feature = right finger": 0.8357692307692308
+    },
+    "max_z": {
+      "false-flag rate": 0.05,
+      "detection rate": 0.365,
+      "top feature = right finger": 0.8311538461538461
+    },
+    "mahalanobis": {
+      "false-flag rate": 0.05,
+      "detection rate": 0.6046153846153847,
+      "top feature = right finger": 0.8938461538461538
+    }
+  },
+  "test_by_score": {
+    "ranges": {
+      "false-flag rate (correct hands)": 0.05423076923076923,
+      "detection rate (mistake hands)": 0.4596153846153846,
+      "correct-part attribution (of detected)": 0.9732217573221758,
+      "correct-finger attribution (of detected)": 0.9355648535564853
+    },
+    "max_z": {
+      "false-flag rate (correct hands)": 0.05346153846153846,
+      "detection rate (mistake hands)": 0.3688461538461538,
+      "correct-part attribution (of detected)": 0.9572471324296142,
+      "correct-finger attribution (of detected)": 0.9124087591240876
+    },
+    "mahalanobis": {
+      "false-flag rate (correct hands)": 0.05384615384615385,
+      "detection rate (mistake hands)": 0.6088461538461538,
+      "correct-part attribution (of detected)": 0.9810486418193304,
+      "correct-finger attribution (of detected)": 0.9450410612760581
+    }
+  },
+  "by_kind": {
+    "bend_index": {
+      "hands": 326.0,
+      "detection": 0.7914110429447853,
+      "part attribution": 0.9961240310077519,
+      "finger attribution": 0.9844961240310077
+    },
+    "bend_middle": {
+      "hands": 306.0,
+      "detection": 0.7581699346405228,
+      "part attribution": 0.9956896551724138,
+      "finger attribution": 0.9612068965517241
+    },
+    "bend_ring": {
+      "hands": 336.0,
+      "detection": 0.7172619047619048,
+      "part attribution": 0.983402489626556,
+      "finger attribution": 0.9377593360995851
+    },
+    "bend_pinky": {
+      "hands": 308.0,
+      "detection": 0.44155844155844154,
+      "part attribution": 1.0,
+      "finger attribution": 0.8823529411764706
+    },
+    "thumb": {
+      "hands": 299.0,
+      "detection": 0.5953177257525084,
+      "part attribution": 0.9943820224719101,
+      "finger attribution": 0.9550561797752809
+    },
+    "spread": {
+      "hands": 354.0,
+      "detection": 0.556497175141243,
+      "part attribution": 0.9847715736040609,
+      "finger attribution": 0.9238578680203046
+    },
+    "palm_turn": {
+      "hands": 328.0,
+      "detection": 0.5792682926829268,
+      "part attribution": 0.968421052631579,
+      "finger attribution": 0.968421052631579
+    },
+    "palm_tilt": {
+      "hands": 343.0,
+      "detection": 0.4402332361516035,
+      "part attribution": 0.9072847682119205,
+      "finger attribution": 0.9072847682119205
+    }
+  },
+  "baseline_threshold": 0.9669424295425415,
+  "baseline": {
+    "false-flag rate (correct hands)": 0.04346153846153846,
+    "detection rate (mistake hands)": 0.42730769230769233,
+    "correct-part attribution (of detected)": null,
+    "correct-finger attribution (of detected)": null
+  },
+  "feedback_or_classifier": {
+    "false-flag rate (correct hands)": 0.047692307692307694,
+    "detection rate (mistake hands)": 0.6223076923076923,
+    "correct-part attribution (of detected)": null,
+    "correct-finger attribution (of detected)": null
+  },
+  "mistakes_still_recognized": 0.6865384615384615,
+  "caught_among_still_recognized": 0.5887955182072829
+}

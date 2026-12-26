@@ -1,0 +1,107 @@
+{
+  "photos": 374,
+  "letters": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z"
+  ],
+  "excluded_folders": [
+    "T"
+  ],
+  "kaggle_file": "letters_landmarks_full.csv",
+  "folds": 5,
+  "target_false_flag": 0.05,
+  "cross_validated": {
+    "before": {
+      "top-1": 0.6149732620320856,
+      "top-5": 0.8155080213903744,
+      "false flags on correct photos": 0.5935828877005348,
+      "synthetic mistakes detected": 0.8288770053475936,
+      "right part named (of detected)": 0.8846774193548387,
+      "separation (AUC)": 0.6971514055306128,
+      "detected at 5% false flags": 0.1768048128342246
+    },
+    "Kaggle only, re-trained here": {
+      "top-1": 0.5721925133689839,
+      "top-5": 0.7967914438502673,
+      "false flags on correct photos": 0.5828877005347594,
+      "synthetic mistakes detected": 0.7981283422459893,
+      "right part named (of detected)": 0.88107202680067,
+      "separation (AUC)": 0.6696516021333181,
+      "detected at 5% false flags": 0.12566844919786097
+    },
+    "after": {
+      "top-1": 0.9491978609625669,
+      "top-5": 0.9973262032085561,
+      "false flags on correct photos": 0.040106951871657755,
+      "synthetic mistakes detected": 0.38836898395721925,
+      "right part named (of detected)": 0.9879518072289156,
+      "separation (AUC)": 0.8718043123909749,
+      "detected at 5% false flags": 0.4408422459893048
+    }
+  },
+  "unclear_check": {
+    "p_unclear": 0.5,
+    "handedness_min": 0.5,
+    "before": {
+      "correct photos skipped (unclear)": 0.0427807486631016,
+      "top-1 on the rest": 0.6424581005586593,
+      "false flags on the rest": 0.5865921787709497,
+      "synthetic mistakes skipped": 0.05247326203208556,
+      "synthetic mistakes detected (of the rest)": 0.8275132275132275
+    },
+    "Kaggle only, re-trained here": {
+      "correct photos skipped (unclear)": 0.09893048128342247,
+      "top-1 on the rest": 0.6231454005934718,
+      "false flags on the rest": 0.5727002967359051,
+      "synthetic mistakes skipped": 0.1019385026737968,
+      "synthetic mistakes detected (of the rest)": 0.7848902121324898
+    },
+    "after": {
+      "correct photos skipped (unclear)": 0.0106951871657754,
+      "top-1 on the rest": 0.9567567567567568,
+      "false flags on the rest": 0.04054054054054054,
+      "synthetic mistakes skipped": 0.05080213903743316,
+      "synthetic mistakes detected (of the rest)": 0.38661971830985914
+    }
+  },
+  "new_person_test": {
+    "before": {
+      "photos": 38.0,
+      "top-1": 0.631578947368421,
+      "false flags": 0.5263157894736842
+    },
+    "Kaggle only, re-trained here": {
+      "photos": 38.0,
+      "top-1": 0.5789473684210527,
+      "false flags": 0.47368421052631576
+    },
+    "after (trained on the other teammate)": {
+      "photos": 38.0,
+      "top-1": 0.6842105263157895,
+      "false flags": 0.05263157894736842
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "photos_found": 386,
+  "photos_no_hand": 19,
+  "method": "mahalanobis",
+  "recognition_top1": 0.5958549222797928,
+  "recognition_top5": 0.7901554404145078,
+  "false_flag_rate_correct_photos": 0.6062176165803109,
+  "synthetic_on_our_hands": {
+    "bend_index": {
+      "hands": 386.0,
+      "detection": 0.8626943005181347,
+      "part attribution": 0.9459459459459459,
+      "finger attribution": 0.7117117117117117,
+      "classifier still says intended": 0.344559585492228
+    },
+    "bend_middle": {
+      "hands": 386.0,
+      "detection": 0.8782383419689119,
+      "part attribution": 0.9616519174041298,
+      "finger attribution": 0.7315634218289085,
+      "classifier still says intended": 0.3290155440414508
+    },
+    "bend_ring": {
+      "hands": 386.0,
+      "detection": 0.8497409326424871,
+      "part attribution": 0.9542682926829268,
+      "finger attribution": 0.7439024390243902,
+      "classifier still says intended": 0.5492227979274611
+    },
+    "bend_pinky": {
+      "hands": 386.0,
+      "detection": 0.7564766839378239,
+      "part attribution": 0.9554794520547946,
+      "finger attribution": 0.5342465753424658,
+      "classifier still says intended": 0.538860103626943
+    },
+    "thumb": {
+      "hands": 386.0,
+      "detection": 0.8005181347150259,
+      "part attribution": 0.9741100323624595,
+      "finger attribution": 0.6116504854368932,
+      "classifier still says intended": 0.4015544041450777
+    },
+    "spread": {
+      "hands": 386.0,
+      "detection": 0.8082901554404145,
+      "part attribution": 0.9647435897435898,
+      "finger attribution": 0.6217948717948718,
+      "classifier still says intended": 0.5518134715025906
+    },
+    "palm_turn": {
+      "hands": 386.0,
+      "detection": 0.8937823834196891,
+      "part attribution": 0.6753623188405797,
+      "finger attribution": 0.6753623188405797,
+      "classifier still says intended": 0.31865284974093266
+    },
+    "palm_tilt": {
+      "hands": 386.0,
+      "detection": 0.8160621761658031,
+      "part attribution": 0.5619047619047619,
+      "finger attribution": 0.5619047619047619,
+      "classifier still says intended": 0.06476683937823834
+    }
+  },
+  "by_photo_set": {
+    "set HEIC": {
+      "photos": 348.0,
+      "letters": 26.0,
+      "top1": 0.5919540229885057,
+      "top5": 0.7902298850574713,
+      "false_flag": 0.6149425287356322
+    },
+    "set JPG/PNG": {
+      "photos": 38.0,
+      "letters": 7.0,
+      "top1": 0.631578947368421,
+      "top5": 0.7894736842105263,
+      "false_flag": 0.5263157894736842
+    }
+  }
+}

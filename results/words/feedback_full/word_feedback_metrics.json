@@ -1,0 +1,37 @@
+{
+ "run": "full",
+ "test_videos": 1536,
+ "val_false_flag": 0.04911879895561358,
+ "test_false_flag": 0.0703125,
+ "detection": 0.4095052083333333,
+ "right_part_first": 0.3684895833333333,
+ "baseline_gru_false_flag": 0.059895833333333336,
+ "baseline_gru_detection": 0.296875,
+ "mistakes_still_recognized": 0.62890625,
+ "by_part": {
+  "handshape": {
+   "detection": 0.8776,
+   "right_part": 0.8698,
+   "gru_detection": 0.1302,
+   "still_recognized": 0.8021
+  },
+  "palm orientation": {
+   "detection": 0.1406,
+   "right_part": 0.099,
+   "gru_detection": 0.6042,
+   "still_recognized": 0.2865
+  },
+  "location": {
+   "detection": 0.3672,
+   "right_part": 0.3229,
+   "gru_detection": 0.388,
+   "still_recognized": 0.5182
+  },
+  "movement": {
+   "detection": 0.2526,
+   "right_part": 0.1823,
+   "gru_detection": 0.0651,
+   "still_recognized": 0.9089
+  }
+ }
+}
