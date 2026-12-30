@@ -75,6 +75,7 @@ We used Google Colab with the project folder in Google Drive.
 | Google Isolated Sign Language Recognition | 04, 05, 07 to 12 | https://www.kaggle.com/competitions/asl-signs (accept the rules first, about 40 GB in full) |
 | ASL Citizen | 06 | https://www.microsoft.com/en-us/research/project/asl-citizen/ (06 downloads only our 25 signs) |
 | Team photos and clips | 03b, 03c, 11, 12 | Our own recordings, not included for privacy |
+| ASL Citizen is licensed for non-commercial research use only, so it is not included here. Download it from the Microsoft page above. |
 
 ### Run order
 
@@ -124,3 +125,5 @@ Notes:
 - Letter recognition is not shown to work for new people.
 - Two-handed signs are not supported. The coach says it cannot assess them.
 - We did not test whether the feedback helps people learn.
+
+Each member's tasks and percentage share are listed in the Contributions section of our final report.
